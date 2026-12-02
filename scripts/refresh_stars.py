@@ -11,6 +11,7 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 ROW = re.compile(r"^\| \[([^\]]+)\]\(https://github\.com/([\w.-]+/[\w.-]+)\) \| ([\d,]+|—) \| (.*) \|$", re.M)
 MARKERS = re.compile(r"<!-- stars:start -->.*?<!-- stars:end -->", re.S)
+ZH_CATALOG = re.compile(r"<!-- catalog:start -->.*?<!-- catalog:end -->", re.S)
 CATEGORIES = {
     "Figure Skills and Generators": ("绘图技能与生成工具", "作図スキルと生成ツール", "그림 스킬과 생성 도구"),
     "Neural Network Diagrams": ("神经网络架构图", "ニューラルネットワーク構成図", "신경망 구조도"),
@@ -70,8 +71,8 @@ def insert_leaderboard(readme, standings, date, edition):
     leaders = []
     for category, leader, count in ranked:
         label = CATEGORIES[category][edition - 1] if edition and category in CATEGORIES else category
-        anchor = category.lower().replace(" ", "-")
-        prefix = "./README.md" if edition else ""
+        anchor = (label if edition == 1 else category).lower().replace(" ", "-")
+        prefix = "./README.md" if edition in (2, 3) else ""
         stars = f"{count:,}" if count is not None else "—"
         leaders.append(f"| {label} | {leader} | {stars} | [{view_all} →]({prefix}#{anchor}) |")
     board = "\n".join([
@@ -82,6 +83,29 @@ def insert_leaderboard(readme, standings, date, edition):
     result, replacements = MARKERS.subn(lambda _: board, readme)
     if replacements != 1:
         raise ValueError(f"Expected one leaderboard block in {EDITIONS[edition][0]}")
+    return result
+
+
+def insert_chinese_catalog(readme, english):
+    translations = {row[2].lower(): row[4] for row in ROW.finditer(readme)}
+    sections = re.split(r"(?m)(^## .+\n)", english)
+    catalog = ["<!-- catalog:start -->"]
+    for index in range(1, len(sections), 2):
+        category = sections[index][3:].strip()
+        rows = list(ROW.finditer(sections[index + 1]))
+        if not rows:
+            continue
+        title = CATEGORIES.get(category, (category,))[0]
+        catalog.extend([f"## {title}", "", "| 仓库 | Stars | 用途 |", "| --- | ---: | --- |"])
+        for row in rows:
+            label, repo, count, description = row.groups()
+            description = translations.get(repo.lower(), description)
+            catalog.append(f"| [{label}](https://github.com/{repo}) | {count} | {description} |")
+        catalog.append("")
+    catalog.append("<!-- catalog:end -->")
+    result, replacements = ZH_CATALOG.subn(lambda _: "\n".join(catalog), readme)
+    if replacements != 1:
+        raise ValueError("Expected one catalog block in README.zh-CN.md")
     return result
 
 
@@ -116,6 +140,7 @@ def main():
         if saved_date:
             date = datetime.date.fromisoformat(saved_date[0])
     texts[0], standings = refresh_catalog(texts[0], None if args.snapshot else github_stars)
+    texts[1] = insert_chinese_catalog(texts[1], texts[0])
     rendered = [insert_leaderboard(text, standings, date, index) for index, text in enumerate(texts)]
     for path, text in zip(paths, rendered):
         path.write_text(text, encoding="utf-8")
