@@ -18,7 +18,7 @@
 | 編集可能な図とベクターツール | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | [すべて見る →](./README.md#editable-diagrams-and-vector-tools) |
 | エージェントの図とワークフロー | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,747 | [すべて見る →](./README.md#agent-figures-and-workflows) |
 | 事後学習の手法とシステム | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 80,637 | [すべて見る →](./README.md#post-training-methods-and-systems) |
-| 作図スキルと生成ツール | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 77,546 | [すべて見る →](./README.md#figure-skills-and-generators) |
+| 作図スキルと生成ツール | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 77,552 | [すべて見る →](./README.md#figure-skills-and-generators) |
 | ニューラルネットワーク構成図 | [openai/CLIP](https://github.com/openai/CLIP) | 34,690 | [すべて見る →](./README.md#neural-network-diagrams) |
 | 実験結果のプロットと図の再現 | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,587 | [すべて見る →](./README.md#results-plots-and-figure-reproduction) |
 | 図の生成研究とベンチマーク | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | [すべて見る →](./README.md#figure-generation-research-and-benchmarks) |

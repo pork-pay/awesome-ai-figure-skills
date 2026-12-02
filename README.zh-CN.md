@@ -18,7 +18,7 @@
 | 可编辑图与矢量工具 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | [查看全部 →](#可编辑图与矢量工具) |
 | Agent 论文图与工作流 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,747 | [查看全部 →](#agent-论文图与工作流) |
 | 后训练方法与系统 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 80,637 | [查看全部 →](#后训练方法与系统) |
-| 绘图技能与生成工具 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 77,546 | [查看全部 →](#绘图技能与生成工具) |
+| 绘图技能与生成工具 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 77,552 | [查看全部 →](#绘图技能与生成工具) |
 | 神经网络架构图 | [openai/CLIP](https://github.com/openai/CLIP) | 34,690 | [查看全部 →](#神经网络架构图) |
 | 结果图与图表复现 | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,587 | [查看全部 →](#结果图与图表复现) |
 | 图形生成研究与基准 | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | [查看全部 →](#图形生成研究与基准) |
@@ -54,20 +54,20 @@ OpenTikZ 示例与可编辑 TikZ 源文件 · [FlashAttention](https://github.co
 
 | 仓库 | Stars | 用途 |
 | --- | ---: | --- |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 77,546 | 用独立的 HTML 和 SVG 文件绘制系统架构、流程与概念图。[官方图库](https://cathrynlavery.github.io/diagram-design/) |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,275 | 生成科研示意图草稿，也可用代码绘制统计图。[示意图指南](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/docs/skill-guides/scientific-schematics.md) |
-| [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37,305 | 通过对话或 MCP 创建和修改原生 draw.io 文件。[演示与安装](https://github.com/DayuanJiang/next-ai-draw-io#readme) |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 77,552 | 用独立的 HTML 和 SVG 文件绘制系统架构、流程与概念图。[官方图库](https://cathrynlavery.github.io/diagram-design/) |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,276 | 生成科研示意图草稿，也可用代码绘制统计图。[示意图指南](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/docs/skill-guides/scientific-schematics.md) |
+| [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 55,881 | 在 Python 或 R 中制作和检查论文图，支持多面板布局与矢量导出。[绘图技能指南](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-figure/README.md) |
+| [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37,306 | 通过对话或 MCP 创建和修改原生 draw.io 文件。[演示与安装](https://github.com/DayuanJiang/next-ai-draw-io#readme) |
 | [yizhiyanhua-ai/fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | 12,115 | 从文字生成技术架构与 Agent 工作流图，支持 SVG 和 PNG。[示例与安装](https://github.com/yizhiyanhua-ai/fireworks-tech-graph#readme) |
 | [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | 11,089 | 将描述或代码转换为可编辑的 draw.io 架构图，并校验图的结构。[示例与导出](https://github.com/Agents365-ai/drawio-skill#readme) |
 | [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 7,721 | 原论文项目入口与作者更新，官方实现见 PaperVizAgent。[论文](https://arxiv.org/abs/2601.23265) · [官方实现](https://github.com/google-research/papervizagent) |
 | [Haojae/scipilot-figure-skill](https://github.com/Haojae/scipilot-figure-skill) | 2,950 | Claude Code 科研配图 Skill。[示例与安装](https://github.com/Haojae/scipilot-figure-skill#readme) |
 | [OpenDCAI/Paper2Any](https://github.com/OpenDCAI/Paper2Any) | 2,833 | 从论文生成可编辑科研配图与技术路线图。[演示与导出格式](https://github.com/OpenDCAI/Paper2Any#readme) |
+| [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) | 2,713 | 通过 Agent 在实时画布上绘制和修改可编辑的 Excalidraw 图。[安装与示例](https://github.com/yctimlin/mcp_excalidraw#readme) |
 | [llmsresearch/paperbanana](https://github.com/llmsresearch/paperbanana) | 2,514 | PaperBanana 社区实现，提供 CLI、MCP 和 Claude Code Skills |
 | [ResearAI/AutoFigure](https://github.com/ResearAI/AutoFigure) | 1,968 | 从科学文本生成研究插图 |
 | [yejy53/Editable-Design](https://github.com/yejy53/Editable-Design) | 1,287 | 参考图驱动的可编辑设计工作流 |
 | [Trae1ounG/paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) | 1,005 | 顶会论文图表复现与科研绘图 Skill |
-| [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) | — | 通过 Agent 在实时画布上绘制和修改可编辑的 Excalidraw 图。[安装与示例](https://github.com/yctimlin/mcp_excalidraw#readme) |
-| [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | — | 在 Python 或 R 中制作和检查论文图，支持多面板布局与矢量导出。[绘图技能指南](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-figure/README.md) |
 
 ## 神经网络架构图
 
@@ -75,6 +75,7 @@ OpenTikZ 示例与可编辑 TikZ 源文件 · [FlashAttention](https://github.co
 | --- | ---: | --- |
 | [openai/CLIP](https://github.com/openai/CLIP) | 34,690 | 双塔图文编码与对比学习示意的源项目。[ICML 论文](https://proceedings.mlr.press/v139/radford21a.html) |
 | [lutzroeder/netron](https://github.com/lutzroeder/netron) | 33,756 | 从真实模型文件检查节点、连接和张量形状 |
+| [Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention) | 25,377 | 用于核对分块注意力和 GPU 不同层级间的数据传输。[FlashAttention 论文](https://arxiv.org/abs/2205.14135) |
 | [HarisIqbal88/PlotNeuralNet](https://github.com/HarisIqbal88/PlotNeuralNet) | 25,125 | 用 LaTeX/TikZ 源文件绘制 CNN 等网络结构 |
 | [dair-ai/ML-Visuals](https://github.com/dair-ai/ML-Visuals) | 17,467 | 机器学习论文和演示可复用的可视化素材 |
 | [facebookresearch/dinov2](https://github.com/facebookresearch/dinov2) | 13,586 | 自监督视觉模型和特征可视化参考 |
@@ -88,7 +89,6 @@ OpenTikZ 示例与可编辑 TikZ 源文件 · [FlashAttention](https://github.co
 | [szagoruyko/pytorchviz](https://github.com/szagoruyko/pytorchviz) | 3,503 | 可视化 PyTorch 自动求导计算图 |
 | [gwding/draw_convnet](https://github.com/gwding/draw_convnet) | 2,868 | 以脚本生成卷积网络结构图 |
 | [mert-kurttutan/torchview](https://github.com/mert-kurttutan/torchview) | 1,094 | 将 PyTorch 前向计算转为带形状的结构图 |
-| [Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention) | — | 用于核对分块注意力和 GPU 不同层级间的数据传输。[FlashAttention 论文](https://arxiv.org/abs/2205.14135) |
 
 ## Agent 论文图与工作流
 
@@ -103,7 +103,7 @@ OpenTikZ 示例与可编辑 TikZ 源文件 · [FlashAttention](https://github.co
 | [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | 39,345 | 语言模型模块与优化管线参考 |
 | [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 31,749 | 参考规划、子 Agent 分工和上下文管理流程。[架构与示例](https://github.com/langchain-ai/deepagents#readme) |
 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | 30,982 | Agent 交接、工具调用与运行轨迹参考 |
-| [huggingface/smolagents](https://github.com/huggingface/smolagents) | 30,629 | 参考代码执行、工具调用和 Agent 循环。[官方文档](https://huggingface.co/docs/smolagents/en/index) |
+| [huggingface/smolagents](https://github.com/huggingface/smolagents) | 30,630 | 参考代码执行、工具调用和 Agent 循环。[官方文档](https://huggingface.co/docs/smolagents/en/index) |
 | [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 20,910 | 代码 Agent 与工具环境循环参考 |
 | [camel-ai/camel](https://github.com/camel-ai/camel) | 18,088 | 多 Agent 角色协作与通信参考 |
 | [qwdwqfwq/topconf-paper-figure-gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) | 2,583 | 顶会 Figure 1 与 teaser 参考图库 |
@@ -115,8 +115,9 @@ OpenTikZ 示例与可编辑 TikZ 源文件 · [FlashAttention](https://github.co
 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 80,637 | 高效微调和强化学习训练流程参考 |
 | [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 76,356 | SFT、偏好优化与模型微调流程参考 |
 | [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | 43,383 | 分布式训练与 ZeRO 切分示意参考 |
+| [huggingface/open-r1](https://github.com/huggingface/open-r1) | 26,497 | 通过开放复现配方核对推理模型的蒸馏、SFT 和 GRPO 流程。[训练配方](https://github.com/huggingface/open-r1#readme) |
 | [verl-project/verl](https://github.com/verl-project/verl) | 24,435 | RL 后训练的采样与更新拓扑参考。[HybridFlow 论文](https://arxiv.org/abs/2409.19256) |
-| [huggingface/peft](https://github.com/huggingface/peft) | 21,940 | LoRA 等参数高效微调模块参考。[方法指南](https://huggingface.co/docs/peft/index) |
+| [huggingface/peft](https://github.com/huggingface/peft) | 21,941 | LoRA 等参数高效微调模块参考。[方法指南](https://huggingface.co/docs/peft/index) |
 | [huggingface/trl](https://github.com/huggingface/trl) | 19,888 | SFT、DPO、PPO、GRPO 等训练方法参考 |
 | [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM) | 18,609 | 数据、张量与流水线并行拓扑参考 |
 | [axolotl-ai-cloud/axolotl](https://github.com/axolotl-ai-cloud/axolotl) | 12,763 | 微调配置、数据配方和训练流程参考 |
@@ -125,8 +126,7 @@ OpenTikZ 示例与可编辑 TikZ 源文件 · [FlashAttention](https://github.co
 | [hao-ai-lab/FastVideo](https://github.com/hao-ai-lab/FastVideo) | 4,867 | 视频生成训练与推理方法参考 |
 | [allenai/open-instruct](https://github.com/allenai/open-instruct) | 3,955 | 开源语言模型指令微调和后训练流程参考 |
 | [NVIDIA-NeMo/RL](https://github.com/NVIDIA-NeMo/RL) | 2,175 | 分布式 LLM 后训练与 RLHF 算法实现参考 |
-| [huggingface/open-r1](https://github.com/huggingface/open-r1) | — | 通过开放复现配方核对推理模型的蒸馏、SFT 和 GRPO 流程。[训练配方](https://github.com/huggingface/open-r1#readme) |
-| [PKU-Alignment/safe-rlhf](https://github.com/PKU-Alignment/safe-rlhf) | — | 参考 RLHF 中独立的奖励模型与安全成本模型，适合绘制约束训练流程。[Safe RLHF 论文](https://arxiv.org/abs/2310.12773) |
+| [PKU-Alignment/safe-rlhf](https://github.com/PKU-Alignment/safe-rlhf) | 1,627 | 参考 RLHF 中独立的奖励模型与安全成本模型，适合绘制约束训练流程。[Safe RLHF 论文](https://arxiv.org/abs/2310.12773) |
 
 ## 可编辑图与矢量工具
 
@@ -140,22 +140,23 @@ OpenTikZ 示例与可编辑 TikZ 源文件 · [FlashAttention](https://github.co
 | [xyflow/xyflow](https://github.com/xyflow/xyflow) | 39,238 | 用 React 或 Svelte 构建交互式节点与连线图。[React Flow 示例](https://reactflow.dev/examples) |
 | [d2lang/d2](https://github.com/d2lang/d2) | 26,011 | 文本定义系统图并导出 SVG |
 | [plantuml/plantuml](https://github.com/plantuml/plantuml) | 13,460 | 用文本绘制组件、活动和时序图 |
+| [antvis/G6](https://github.com/antvis/G6) | 12,410 | 制作可交互的多 Agent 关系图、依赖图与系统拓扑图。[官方示例](https://g6.antv.antgroup.com/en/examples) |
 | [vega/vega](https://github.com/vega/vega) | 12,061 | 以 JSON 维护数据驱动图形，可渲染为 SVG |
 | [jgraph/drawio](https://github.com/jgraph/drawio) | 9,703 | 图形化编辑模块、箭头，保存为 .drawio |
 | [gitbrent/PptxGenJS](https://github.com/gitbrent/PptxGenJS) | 6,437 | 以代码生成原生 PowerPoint 形状和文字 |
 | [jgraph/drawio-mcp](https://github.com/jgraph/drawio-mcp) | 5,935 | 将流程图生成和编辑接入 MCP |
+| [yuzutech/kroki](https://github.com/yuzutech/kroki) | 4,422 | 通过统一接口渲染 Graphviz、D2 和 PlantUML 等文本制图源文件。[支持格式与示例](https://kroki.io/) |
+| [kieler/elkjs](https://github.com/kieler/elkjs) | 2,931 | 用 JavaScript 对有向图和分层图自动排版，并规划连线路径。[分层布局文档](https://eclipse.dev/elk/reference/algorithms/org-eclipse-elk-layered.html) |
 | [cetz-package/cetz](https://github.com/cetz-package/cetz) | 1,887 | 用可编辑的 Typst 源文件绘制科研图。[官方图库](https://github.com/cetz-package/cetz#examples) |
+| [xflr6/graphviz](https://github.com/xflr6/graphviz) | 1,819 | 在 Python 中生成可编辑的 DOT，渲染模型、依赖和工作流图为 SVG。[Python 示例与格式](https://graphviz.readthedocs.io/en/stable/manual.html) |
 | [pgf-tikz/pgf](https://github.com/pgf-tikz/pgf) | 1,380 | 直接维护 TikZ 源文件，在 LaTeX 中编译矢量图 |
-| [antvis/G6](https://github.com/antvis/G6) | — | 制作可交互的多 Agent 关系图、依赖图与系统拓扑图。[官方示例](https://g6.antv.antgroup.com/en/examples) |
-| [kieler/elkjs](https://github.com/kieler/elkjs) | — | 用 JavaScript 对有向图和分层图自动排版，并规划连线路径。[分层布局文档](https://eclipse.dev/elk/reference/algorithms/org-eclipse-elk-layered.html) |
-| [xflr6/graphviz](https://github.com/xflr6/graphviz) | — | 在 Python 中生成可编辑的 DOT，渲染模型、依赖和工作流图为 SVG。[Python 示例与格式](https://graphviz.readthedocs.io/en/stable/manual.html) |
-| [yuzutech/kroki](https://github.com/yuzutech/kroki) | — | 通过统一接口渲染 Graphviz、D2 和 PlantUML 等文本制图源文件。[支持格式与示例](https://kroki.io/) |
 
 ## 结果图与图表复现
 
 | 仓库 | Stars | 用途 |
 | --- | ---: | --- |
 | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,587 | 消融、学习曲线和多面板统计图，可导出 PDF/SVG |
+| [bokeh/bokeh](https://github.com/bokeh/bokeh) | 20,498 | 用 Python 制作联动交互图，探索时间序列、嵌入和实验结果。[示例图库](https://docs.bokeh.org/en/latest/docs/gallery.html) |
 | [plotly/plotly.py](https://github.com/plotly/plotly.py) | 18,960 | 交互式结果探索，也可通过 Kaleido 导出静态图 |
 | [mwaskom/seaborn](https://github.com/mwaskom/seaborn) | 14,131 | 统计分布、多组对比和置信区间可视化 |
 | [rougier/scientific-visualization-book](https://github.com/rougier/scientific-visualization-book) | 11,744 | 科学可视化教材，含完整绘图示例 |
@@ -166,17 +167,16 @@ OpenTikZ 示例与可编辑 TikZ 源文件 · [FlashAttention](https://github.co
 | [pyvista/pyvista](https://github.com/pyvista/pyvista) | 3,890 | 网格、体数据与三维研究结果可视化 |
 | [holoviz/datashader](https://github.com/holoviz/datashader) | 3,574 | 大规模点集与分布可视化 |
 | [rougier/matplotlib-tutorial](https://github.com/rougier/matplotlib-tutorial) | 3,181 | Matplotlib 样式、布局和图元示例 |
-| [bokeh/bokeh](https://github.com/bokeh/bokeh) | — | 用 Python 制作联动交互图，探索时间序列、嵌入和实验结果。[示例图库](https://docs.bokeh.org/en/latest/docs/gallery.html) |
-| [holoviz/holoviews](https://github.com/holoviz/holoviews) | — | 用 Python 声明式组合可联动的统计与科研可视化。[示例图库](https://holoviews.org/gallery/index.html) |
-| [jokergoo/ComplexHeatmap](https://github.com/jokergoo/ComplexHeatmap) | — | 在 R 中制作带注释的组合热图，适合模型对比、消融和其他矩阵结果。[参考手册与示例](https://jokergoo.github.io/ComplexHeatmap-reference/book/) |
-| [thomasp85/patchwork](https://github.com/thomasp85/patchwork) | — | 组合 ggplot2 图表为带编号的多面板图，支持坐标轴对齐与共用图例。[布局指南](https://patchwork.data-imaginist.com/articles/guides/layout.html) |
+| [holoviz/holoviews](https://github.com/holoviz/holoviews) | 2,920 | 用 Python 声明式组合可联动的统计与科研可视化。[示例图库](https://holoviews.org/gallery/index.html) |
+| [thomasp85/patchwork](https://github.com/thomasp85/patchwork) | 2,622 | 组合 ggplot2 图表为带编号的多面板图，支持坐标轴对齐与共用图例。[布局指南](https://patchwork.data-imaginist.com/articles/guides/layout.html) |
+| [jokergoo/ComplexHeatmap](https://github.com/jokergoo/ComplexHeatmap) | 1,567 | 在 R 中制作带注释的组合热图，适合模型对比、消融和其他矩阵结果。[参考手册与示例](https://jokergoo.github.io/ComplexHeatmap-reference/book/) |
 
 ## 图形生成研究与基准
 
 | 仓库 | Stars | 用途 |
 | --- | ---: | --- |
 | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | 由图像生成 SVG 代码。[CVPR 论文与示例源文件](https://github.com/joanrod/star-vector#readme) |
-| [alexandre01/deepsvg](https://github.com/alexandre01/deepsvg) | — | NeurIPS 矢量图研究，用 SVG 数据生成、插值和制作图形动画。[DeepSVG 论文](https://arxiv.org/abs/2007.11301) |
+| [alexandre01/deepsvg](https://github.com/alexandre01/deepsvg) | 1,169 | NeurIPS 矢量图研究，用 SVG 数据生成、插值和制作图形动画。[DeepSVG 论文](https://arxiv.org/abs/2007.11301) |
 
 <!-- catalog:end -->
 
