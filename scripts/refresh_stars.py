@@ -1,4 +1,4 @@
-"""Refresh the README catalog and category leaders from GitHub."""
+"""Refresh the English catalog and all language editions of the leaderboard."""
 import argparse
 import datetime
 import json
@@ -8,15 +8,28 @@ import re
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
-README = Path(__file__).resolve().parents[1] / "README.md"
+ROOT = Path(__file__).resolve().parents[1]
 ROW = re.compile(r"^\| \[([^\]]+)\]\(https://github\.com/([\w.-]+/[\w.-]+)\) \| ([\d,]+|—) \| (.*) \|$", re.M)
 MARKERS = re.compile(r"<!-- stars:start -->.*?<!-- stars:end -->", re.S)
+CATEGORIES = {
+    "Figure Skills and Generators": ("绘图技能与生成工具", "作図スキルと生成ツール", "그림 스킬과 생성 도구"),
+    "Neural Network Diagrams": ("神经网络架构图", "ニューラルネットワーク構成図", "신경망 구조도"),
+    "Agent Figures and Workflows": ("Agent 论文图与工作流", "エージェントの図とワークフロー", "에이전트 그림과 워크플로"),
+    "Post-Training Methods and Systems": ("后训练方法与系统", "事後学習の手法とシステム", "후학습 방법과 시스템"),
+    "Editable Diagrams and Vector Tools": ("可编辑图与矢量工具", "編集可能な図とベクターツール", "편집 가능한 도식과 벡터 도구"),
+    "Results Plots and Figure Reproduction": ("结果图与图表复现", "実験結果のプロットと図の再現", "결과 그래프와 그림 재현"),
+    "Figure Generation Research and Benchmarks": ("图形生成研究与基准", "図の生成研究とベンチマーク", "그림 생성 연구와 벤치마크"),
+}
+EDITIONS = (
+    ("README.md", "Category Leaders", "Category | Top repository | Stars | Coverage", "Snapshot", "Coverage", "Leaders are based on the repositories with available counts."),
+    ("README.zh-CN.md", "分类榜首", "分类 | 榜首仓库 | Stars | 数据覆盖", "更新时间", "覆盖", "榜首按已有 Stars 数据计算。"),
+    ("README.ja.md", "カテゴリ別ランキング", "カテゴリ | 首位のリポジトリ | Stars | 取得件数", "更新日", "取得件数", "スター数を取得できたリポジトリを集計しています。"),
+    ("README.ko.md", "카테고리별 순위", "카테고리 | 1위 저장소 | Stars | 집계 범위", "업데이트", "집계 범위", "스타 수를 확인한 저장소를 기준으로 집계합니다."),
+)
 
 
-def refresh(readme, fetch=None):
-    covered = 0
-    total = 0
-    leaders = []
+def refresh_catalog(readme, fetch):
+    standings = []
     sections = re.split(r"(?m)(^## .+\n)", readme)
     for index in range(1, len(sections), 2):
         title = sections[index][3:].strip()
@@ -27,37 +40,48 @@ def refresh(readme, fetch=None):
         rows = []
         for item in matches:
             label, repo, original, description = item.groups()
-            count = int(original.replace(",", "")) if original != "—" else None
-            if fetch is not None:
+            if fetch is None:
+                count = int(original.replace(",", "")) if original != "—" else None
+            else:
                 count = fetch(repo)
             rows.append((count, label, repo, description))
         rows.sort(key=lambda row: (row[0] is None, -(row[0] or 0), row[2].lower()))
         known = sum(row[0] is not None for row in rows)
-        covered += known
-        total += len(rows)
         count, label, repo, _ = rows[0]
         leader = f"[{label}](https://github.com/{repo})" if known else "—"
         stars = f"{count:,}" if known else "—"
-        leaders.append(f"| {title} | {leader} | {stars} | {known}/{len(rows)} |")
-        rendered = "\n".join(
+        standings.append((title, leader, stars, known, len(rows)))
+        table = "\n".join(
             f"| [{label}](https://github.com/{repo}) | {f'{count:,}' if count is not None else '—'} | {description} |"
             for count, label, repo, description in rows
         )
-        sections[index + 1] = body[:matches[0].start()] + rendered + body[matches[-1].end():]
-    if not total:
+        sections[index + 1] = body[:matches[0].start()] + table + body[matches[-1].end():]
+    if not standings:
         raise ValueError("No catalog entries found")
-    date = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).date()
-    note = f"GitHub Stars · Snapshot {date} (UTC+8) · Coverage **{covered}/{total}**."
-    if covered < total:
-        note += " Leaders are based on the repositories with available counts."
+    return "".join(sections), standings
+
+
+def insert_leaderboard(readme, standings, date, edition):
+    _, title, columns, snapshot_label, coverage_label, incomplete = EDITIONS[edition]
+    known = sum(row[3] for row in standings)
+    total = sum(row[4] for row in standings)
+    note = f"GitHub Stars · {snapshot_label} {date} (UTC+8) · {coverage_label} **{known}/{total}**"
+    if known < total:
+        note += f" · {incomplete}"
+    leaders = []
+    for category, leader, stars, count, size in standings:
+        label = CATEGORIES[category][edition - 1] if edition and category in CATEGORIES else category
+        anchor = category.lower().replace(" ", "-")
+        prefix = "./README.md" if edition else ""
+        leaders.append(f"| [{label}]({prefix}#{anchor}) | {leader} | {stars} | {count}/{size} |")
     board = "\n".join([
-        "<!-- stars:start -->", "## 🏆 Category Leaders", "", note, "",
-        "| Category | Top repository | Stars | Coverage |", "| --- | --- | ---: | ---: |",
+        "<!-- stars:start -->", f"## 🏆 {title}", "", note, "",
+        f"| {columns} |", "| --- | --- | ---: | ---: |",
         *leaders, "", "<!-- stars:end -->",
     ])
-    result, replacements = MARKERS.subn(lambda _: board, "".join(sections))
+    result, replacements = MARKERS.subn(lambda _: board, readme)
     if replacements != 1:
-        raise ValueError("Expected exactly one leaderboard block")
+        raise ValueError(f"Expected one leaderboard block in {EDITIONS[edition][0]}")
     return result
 
 
@@ -79,8 +103,23 @@ def github_stars(repo):
         raise
 
 
-if __name__ == "__main__":
+def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--snapshot", action="store_true", help="Use existing README counts")
     args = parser.parse_args()
-    README.write_text(refresh(README.read_text(), None if args.snapshot else github_stars))
+    paths = [ROOT / edition[0] for edition in EDITIONS]
+    texts = [path.read_text(encoding="utf-8") for path in paths]
+    date = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).date()
+    if args.snapshot:
+        saved_block = MARKERS.search(texts[0])
+        saved_date = re.search(r"\d{4}-\d{2}-\d{2}", saved_block[0]) if saved_block else None
+        if saved_date:
+            date = datetime.date.fromisoformat(saved_date[0])
+    texts[0], standings = refresh_catalog(texts[0], None if args.snapshot else github_stars)
+    rendered = [insert_leaderboard(text, standings, date, index) for index, text in enumerate(texts)]
+    for path, text in zip(paths, rendered):
+        path.write_text(text, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

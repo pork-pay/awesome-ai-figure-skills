@@ -1,40 +1,57 @@
-# Awesome AI Figure Skills
+# Follow Along, Stay on Track
 
-**Find the right tool to draw your next AI paper figure.**
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-A curated directory of **91 GitHub repositories** for neural network diagrams, agent workflows, post-training pipelines, and publication-ready plots. Browse editable draw.io, PowerPoint, SVG, and TikZ workflows alongside paper galleries and implementation references.
+**Awesome AI Figure Skills** helps you find the right tools for architecture diagrams, agent workflows, post-training figures, and reproducible plots.
 
-[![Daily Stars refresh](https://github.com/pork-pay/awesome-ai-figure-skills/actions/workflows/stars.yml/badge.svg)](https://github.com/pork-pay/awesome-ai-figure-skills/actions/workflows/stars.yml)
 [![GitHub stars](https://img.shields.io/github/stars/pork-pay/awesome-ai-figure-skills?style=flat)](https://github.com/pork-pay/awesome-ai-figure-skills/stargazers)
+[![Daily Stars refresh](https://github.com/pork-pay/awesome-ai-figure-skills/actions/workflows/stars.yml/badge.svg)](https://github.com/pork-pay/awesome-ai-figure-skills/actions/workflows/stars.yml)
+
+[![Figure skill showcase cycling through FlashAttention, Agent + MCP, and LoRA examples](assets/figures/skill-showcase.gif)](#figure-gallery)
+
+[Figure gallery](#figure-gallery) · [Start here](#start-here) · [Full catalog](#figure-skills-and-generators) · [Contribute](#contribute)
 
 <!-- stars:start -->
 ## 🏆 Category Leaders
 
-GitHub Stars · Snapshot 2026-12-02 (UTC+8) · Coverage **91/91**.
+GitHub Stars · Snapshot 2026-12-02 (UTC+8) · Coverage **91/97** · Leaders are based on the repositories with available counts.
 
 | Category | Top repository | Stars | Coverage |
 | --- | --- | ---: | ---: |
-| Figure Skills and Generators | [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 7,721 | 23/23 |
-| Neural Network Diagrams | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | 16/16 |
-| Agent Figures and Workflows | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,744 | 13/13 |
-| Post-Training Methods and Systems | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,030 | 14/14 |
-| Editable Diagrams and Vector Tools | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | 13/13 |
-| Results Plots and Figure Reproduction | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | 55,212 | 11/11 |
-| Figure Generation Research and Benchmarks | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | 1/1 |
+| [Figure Skills and Generators](#figure-skills-and-generators) | [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 7,721 | 23/28 |
+| [Neural Network Diagrams](#neural-network-diagrams) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | 16/17 |
+| [Agent Figures and Workflows](#agent-figures-and-workflows) | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,744 | 13/13 |
+| [Post-Training Methods and Systems](#post-training-methods-and-systems) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,030 | 14/14 |
+| [Editable Diagrams and Vector Tools](#editable-diagrams-and-vector-tools) | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | 13/13 |
+| [Results Plots and Figure Reproduction](#results-plots-and-figure-reproduction) | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | 55,212 | 11/11 |
+| [Figure Generation Research and Benchmarks](#figure-generation-research-and-benchmarks) | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | 1/1 |
 
 <!-- stars:end -->
 
-## Find a tool by task
+## Figure gallery
 
-| What are you drawing? | Where to start |
-| --- | --- |
-| Transformer, DiT, or CNN architecture | [OpenTikZ](https://github.com/opentikz/opentikz) for templates and [Torchview](https://github.com/mert-kurttutan/torchview) to check forward paths and tensor shapes |
-| Agent, RAG, or multi-agent workflow | [AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery) for composition and [LangGraph](https://github.com/langchain-ai/langgraph) for states, branches, and loops |
-| SFT, DPO, PPO, or GRPO pipeline | [TRL](https://github.com/huggingface/trl) for training algorithms and [veRL](https://github.com/verl-project/verl) for rollouts and policy updates |
-| Editable paper figure | [Codex Paper Figure](https://github.com/pengqianhan/codex-paper-figure-skill) for draw.io, [paper-to-figures](https://github.com/lancorrect/paper-to-figures) for PowerPoint, or [OpenTikZ](https://github.com/opentikz/opentikz) for LaTeX |
-| Ablation, result plot, or learning curve | [paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) for examples and [Matplotlib](https://github.com/matplotlib/matplotlib) for reproducible plotting code |
+<p align="center">
+  <a href="assets/figures/flash-attention.png"><img src="assets/figures/flash-attention.png" width="31%" alt="FlashAttention diagram with memory hierarchy, tiling, and fused operations"></a>
+  <a href="assets/figures/agent-mcp-stack.png"><img src="assets/figures/agent-mcp-stack.png" width="31%" alt="Agent and MCP stack with tool calls routed to three services"></a>
+  <a href="assets/figures/lora.png"><img src="assets/figures/lora.png" width="31%" alt="LoRA training with low-rank factors alongside pretrained weights, followed by merged weights"></a>
+</p>
 
-GitHub Actions refreshes the rankings daily at 01:23 UTC. Descriptions are based on upstream project documentation. Check upstream for installation requirements and native output formats.
+OpenTikZ examples with editable TikZ sources · [FlashAttention](https://github.com/opentikz/opentikz/tree/359befbf8e8af7ce08e7e387b2c2a198e0ca735d/examples/flash-attention) · [Agent + MCP](https://github.com/opentikz/opentikz/tree/359befbf8e8af7ce08e7e387b2c2a198e0ca735d/templates/agent-mcp-stack) · [LoRA](https://github.com/opentikz/opentikz/tree/359befbf8e8af7ce08e7e387b2c2a198e0ca735d/examples/lora) · [Credits](assets/figures/CREDITS.md)
+
+## Start here
+
+| If you need… | Try… | What you can edit |
+| --- | --- | --- |
+| A LaTeX-native architecture or training figure | [OpenTikZ](https://github.com/opentikz/opentikz) | Standalone TikZ source, templates, and icons |
+| A figure with draggable modules and connectors | [Research Draw.io Skill](https://github.com/QIANJINYDX/research-drawio-skill) or [Codex Paper Figure](https://github.com/pengqianhan/codex-paper-figure-skill) | Native draw.io; Research Draw.io also documents a direct drawing route |
+| A figure collaborators can edit in PowerPoint | [paper-to-figures](https://github.com/lancorrect/paper-to-figures) | PowerPoint shapes and labels |
+| Help choosing a structure from a method section | [CCF-Figure](https://github.com/Deepshare-Official/CCF-Figure) | Figure brief and composition guidance |
+| A reference-guided visual draft | [PaperVizAgent](https://github.com/google-research/papervizagent) | Image drafts and a reference-driven generation workflow |
+| Results plots backed by your data | [paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) and [Matplotlib](https://github.com/matplotlib/matplotlib) | Plotting code, axes, and labels |
+
+These picks are based on documented workflows and output formats. Category leaders are ranked by repository Stars and include implementation references. The directory welcomes tools with reproducible examples and side-by-side runs.
+
+GitHub Actions refreshes the rankings daily at 01:23 UTC. Check upstream for installation requirements and native output formats.
 
 ## Figure Skills and Generators
 
@@ -65,6 +82,11 @@ Installable skills, paper-to-figure systems, and related indexes.
 | [lancorrect/paper-to-figures](https://github.com/lancorrect/paper-to-figures) | 3 | Generate native PowerPoint shapes with Codex or Claude Code |
 | [Mishrakshitij/paper-figure-creation-skill](https://github.com/Mishrakshitij/paper-figure-creation-skill) | 3 | Agent skill for paper architecture diagrams and results plots |
 | [lifugithub/autofigure-edit](https://github.com/lifugithub/autofigure-edit) | 0 | Generate editable SVG from methods and refine it in a browser editor |
+| [Deepshare-Official/CCF-Figure](https://github.com/Deepshare-Official/CCF-Figure) | — | Select a figure structure from the paper’s contribution and guide composition |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | — | Scientific schematics skill for raster drafts and a scientific visualization skill for code-based plots |
+| [lilingm963/scifig-ai-scientific-figure-skill](https://github.com/lilingm963/scifig-ai-scientific-figure-skill) | — | Turn methods and figure briefs into diagrams with the agent’s available image tool |
+| [QIANJINYDX/research-drawio-skill](https://github.com/QIANJINYDX/research-drawio-skill) | — | Codex skills for direct drawing or reference-led reconstruction in native draw.io |
+| [yss-off/research-figure-kit](https://github.com/yss-off/research-figure-kit) | — | Codex plugin for draw.io academic diagrams, editable source, and scientific visualization |
 
 ## Neural Network Diagrams
 
@@ -88,6 +110,7 @@ Draw architectures and cross-check model operators, tensor shapes, and connectio
 | [mert-kurttutan/torchview](https://github.com/mert-kurttutan/torchview) | 1,094 | Visualize PyTorch forward graphs with tensor shapes |
 | [paulgavrikov/visualkeras](https://github.com/paulgavrikov/visualkeras) | 663 | Visualize Keras layers and branches using Python |
 | [HaozheZhang6/archscope](https://github.com/HaozheZhang6/archscope) | 4 | Draw hierarchical model and training diagrams from code |
+| [fraserlove/nntikz](https://github.com/fraserlove/nntikz) | — | Editable TikZ diagrams for neural nets, attention, and Transformers |
 
 ## Agent Figures and Workflows
 

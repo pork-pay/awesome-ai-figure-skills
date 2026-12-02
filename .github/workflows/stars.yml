@@ -28,11 +28,11 @@ jobs:
         run: python3 scripts/refresh_stars.py
       - name: Publish the daily snapshot
         run: |
-          if git diff --quiet -- README.md; then
+          if git diff --quiet -- README.md README.*.md; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md
+          git add -- README.md README.*.md
           git commit -m 'Refresh GitHub Stars leaderboard'
           git push
