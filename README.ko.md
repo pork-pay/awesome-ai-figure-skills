@@ -11,14 +11,14 @@
 <!-- stars:start -->
 ## 🏆 카테고리별 순위
 
-GitHub Stars · 업데이트 2026-12-02 (UTC+8) · 집계 범위 **91/97** · 스타 수를 확인한 저장소를 기준으로 집계합니다.
+GitHub Stars · 업데이트 2026-12-02 (UTC+8) · 집계 범위 **97/97**
 
 | 카테고리 | 1위 저장소 | Stars | 집계 범위 |
 | --- | --- | ---: | ---: |
-| [그림 스킬과 생성 도구](./README.md#figure-skills-and-generators) | [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 7,721 | 23/28 |
-| [신경망 구조도](./README.md#neural-network-diagrams) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | 16/17 |
-| [에이전트 그림과 워크플로](./README.md#agent-figures-and-workflows) | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,744 | 13/13 |
-| [후학습 방법과 시스템](./README.md#post-training-methods-and-systems) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,030 | 14/14 |
+| [그림 스킬과 생성 도구](./README.md#figure-skills-and-generators) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,268 | 28/28 |
+| [신경망 구조도](./README.md#neural-network-diagrams) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | 17/17 |
+| [에이전트 그림과 워크플로](./README.md#agent-figures-and-workflows) | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,745 | 13/13 |
+| [후학습 방법과 시스템](./README.md#post-training-methods-and-systems) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,032 | 14/14 |
 | [편집 가능한 도식과 벡터 도구](./README.md#editable-diagrams-and-vector-tools) | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | 13/13 |
 | [결과 그래프와 그림 재현](./README.md#results-plots-and-figure-reproduction) | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | 55,212 | 11/11 |
 | [그림 생성 연구와 벤치마크](./README.md#figure-generation-research-and-benchmarks) | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | 1/1 |

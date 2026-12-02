@@ -14,14 +14,14 @@
 <!-- stars:start -->
 ## 🏆 Category Leaders
 
-GitHub Stars · Snapshot 2026-12-02 (UTC+8) · Coverage **91/97** · Leaders are based on the repositories with available counts.
+GitHub Stars · Snapshot 2026-12-02 (UTC+8) · Coverage **97/97**
 
 | Category | Top repository | Stars | Coverage |
 | --- | --- | ---: | ---: |
-| [Figure Skills and Generators](#figure-skills-and-generators) | [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 7,721 | 23/28 |
-| [Neural Network Diagrams](#neural-network-diagrams) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | 16/17 |
-| [Agent Figures and Workflows](#agent-figures-and-workflows) | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,744 | 13/13 |
-| [Post-Training Methods and Systems](#post-training-methods-and-systems) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,030 | 14/14 |
+| [Figure Skills and Generators](#figure-skills-and-generators) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,268 | 28/28 |
+| [Neural Network Diagrams](#neural-network-diagrams) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | 17/17 |
+| [Agent Figures and Workflows](#agent-figures-and-workflows) | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,745 | 13/13 |
+| [Post-Training Methods and Systems](#post-training-methods-and-systems) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,032 | 14/14 |
 | [Editable Diagrams and Vector Tools](#editable-diagrams-and-vector-tools) | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | 13/13 |
 | [Results Plots and Figure Reproduction](#results-plots-and-figure-reproduction) | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | 55,212 | 11/11 |
 | [Figure Generation Research and Benchmarks](#figure-generation-research-and-benchmarks) | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | 1/1 |
@@ -59,8 +59,9 @@ Installable skills, paper-to-figure systems, and related indexes.
 
 | Repository | Stars | Use case |
 | --- | ---: | --- |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,268 | Scientific schematics skill for raster drafts and a scientific visualization skill for code-based plots |
 | [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 7,721 | Original paper and author updates. See PaperVizAgent for the official implementation. |
-| [Haojae/scipilot-figure-skill](https://github.com/Haojae/scipilot-figure-skill) | 2,949 | Scientific figure skill for Claude Code |
+| [Haojae/scipilot-figure-skill](https://github.com/Haojae/scipilot-figure-skill) | 2,950 | Scientific figure skill for Claude Code |
 | [OpenDCAI/Paper2Any](https://github.com/OpenDCAI/Paper2Any) | 2,833 | Generate editable research figures and technical roadmaps from papers |
 | [llmsresearch/paperbanana](https://github.com/llmsresearch/paperbanana) | 2,514 | Community PaperBanana implementation with CLI, MCP, and Claude Code skills |
 | [ResearAI/AutoFigure](https://github.com/ResearAI/AutoFigure) | 1,968 | Generate illustrations from scientific text |
@@ -68,7 +69,9 @@ Installable skills, paper-to-figure systems, and related indexes.
 | [Trae1ounG/paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) | 1,005 | Recreate paper figures and plots from conference examples |
 | [google-research/papervizagent](https://github.com/google-research/papervizagent) | 609 | Official PaperBanana implementation for reference-guided diagrams and plots |
 | [kael-odin/awesome-academic-research-skills](https://github.com/kael-odin/awesome-academic-research-skills) | 300 | Chinese-language research skill index covering plotting tools |
+| [Deepshare-Official/CCF-Figure](https://github.com/Deepshare-Official/CCF-Figure) | 290 | Select a figure structure from the paper’s contribution and guide composition |
 | [opentikz/opentikz](https://github.com/opentikz/opentikz) | 251 | Editable TikZ templates and icons with a Claude Code skill and documented Codex workflow |
+| [QIANJINYDX/research-drawio-skill](https://github.com/QIANJINYDX/research-drawio-skill) | 57 | Codex skills for direct drawing or reference-led reconstruction in native draw.io |
 | [qhy991/Scientific-Figure-Design](https://github.com/qhy991/Scientific-Figure-Design) | 51 | Create editable draw.io sources and publication exports |
 | [plbbl/academic-diagram-skill](https://github.com/plbbl/academic-diagram-skill) | 35 | Academic diagram skill with attributed figure references |
 | [pengqianhan/codex-paper-figure-skill](https://github.com/pengqianhan/codex-paper-figure-skill) | 34 | Codex workflow for editable draw.io paper figures |
@@ -80,13 +83,10 @@ Installable skills, paper-to-figure systems, and related indexes.
 | [guangzhaoli/image2editable](https://github.com/guangzhaoli/image2editable) | 4 | Reconstruct figures from images and papers in editable SVG or PowerPoint |
 | [javidmardanov/paper-banana-skill](https://github.com/javidmardanov/paper-banana-skill) | 3 | Generate illustrations from methods and statistical plots from code |
 | [lancorrect/paper-to-figures](https://github.com/lancorrect/paper-to-figures) | 3 | Generate native PowerPoint shapes with Codex or Claude Code |
+| [lilingm963/scifig-ai-scientific-figure-skill](https://github.com/lilingm963/scifig-ai-scientific-figure-skill) | 3 | Turn methods and figure briefs into diagrams with the agent’s available image tool |
 | [Mishrakshitij/paper-figure-creation-skill](https://github.com/Mishrakshitij/paper-figure-creation-skill) | 3 | Agent skill for paper architecture diagrams and results plots |
+| [yss-off/research-figure-kit](https://github.com/yss-off/research-figure-kit) | 3 | Codex plugin for draw.io academic diagrams, editable source, and scientific visualization |
 | [lifugithub/autofigure-edit](https://github.com/lifugithub/autofigure-edit) | 0 | Generate editable SVG from methods and refine it in a browser editor |
-| [Deepshare-Official/CCF-Figure](https://github.com/Deepshare-Official/CCF-Figure) | — | Select a figure structure from the paper’s contribution and guide composition |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | — | Scientific schematics skill for raster drafts and a scientific visualization skill for code-based plots |
-| [lilingm963/scifig-ai-scientific-figure-skill](https://github.com/lilingm963/scifig-ai-scientific-figure-skill) | — | Turn methods and figure briefs into diagrams with the agent’s available image tool |
-| [QIANJINYDX/research-drawio-skill](https://github.com/QIANJINYDX/research-drawio-skill) | — | Codex skills for direct drawing or reference-led reconstruction in native draw.io |
-| [yss-off/research-figure-kit](https://github.com/yss-off/research-figure-kit) | — | Codex plugin for draw.io academic diagrams, editable source, and scientific visualization |
 
 ## Neural Network Diagrams
 
@@ -109,8 +109,8 @@ Draw architectures and cross-check model operators, tensor shapes, and connectio
 | [gwding/draw_convnet](https://github.com/gwding/draw_convnet) | 2,868 | Draw convolutional network diagrams from scripts |
 | [mert-kurttutan/torchview](https://github.com/mert-kurttutan/torchview) | 1,094 | Visualize PyTorch forward graphs with tensor shapes |
 | [paulgavrikov/visualkeras](https://github.com/paulgavrikov/visualkeras) | 663 | Visualize Keras layers and branches using Python |
+| [fraserlove/nntikz](https://github.com/fraserlove/nntikz) | 102 | Editable TikZ diagrams for neural nets, attention, and Transformers |
 | [HaozheZhang6/archscope](https://github.com/HaozheZhang6/archscope) | 4 | Draw hierarchical model and training diagrams from code |
-| [fraserlove/nntikz](https://github.com/fraserlove/nntikz) | — | Editable TikZ diagrams for neural nets, attention, and Transformers |
 
 ## Agent Figures and Workflows
 
@@ -118,12 +118,12 @@ Find composition references and check tool calls, roles, state, and feedback loo
 
 | Repository | Stars | Use case |
 | --- | ---: | --- |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,744 | Reference for software agents interacting with execution environments |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,745 | Reference for software agents interacting with execution environments |
 | [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 71,553 | Reference for software development roles and agent workflows |
 | [microsoft/autogen](https://github.com/microsoft/autogen) | 61,966 | Reference for collaboration and message routing across agents |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 61,431 | Reference for agent roles, tasks, and orchestration |
 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,106 | Reference for RAG indexing, retrieval, and generation |
-| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 45,705 | Reference for stateful agent graphs, branching, and loops |
+| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 45,706 | Reference for stateful agent graphs, branching, and loops |
 | [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | 39,344 | Reference for language model modules and optimization pipelines |
 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | 30,982 | Reference for handoffs, tool calls, and traces |
 | [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 20,910 | Reference for coding agent and tool-environment loops |
@@ -138,9 +138,9 @@ Use these implementations to trace data flow, rollouts, rewards, and policy upda
 
 | Repository | Stars | Use case |
 | --- | ---: | --- |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,030 | Reference for inference scheduling and KV caching |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 80,632 | Reference for efficient fine-tuning and reinforcement learning |
-| [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 76,355 | Reference for SFT and preference tuning workflows |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,032 | Reference for inference scheduling and KV caching |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 80,633 | Reference for efficient fine-tuning and reinforcement learning |
+| [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 76,356 | Reference for SFT and preference tuning workflows |
 | [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | 43,384 | Reference for distributed training and ZeRO partitioning |
 | [verl-project/verl](https://github.com/verl-project/verl) | 24,435 | Reference for RL rollout and policy update topology |
 | [huggingface/peft](https://github.com/huggingface/peft) | 21,940 | Reference for LoRA and parameter-efficient fine-tuning |
@@ -168,7 +168,7 @@ Keep the native source so you can move blocks, rewire arrows, and adjust typogra
 | [d2lang/d2](https://github.com/d2lang/d2) | 26,011 | Define system diagrams as text and export SVG |
 | [plantuml/plantuml](https://github.com/plantuml/plantuml) | 13,460 | Write component, activity, and sequence diagrams as text |
 | [vega/vega](https://github.com/vega/vega) | 12,061 | Define data-driven graphics in JSON and render SVG |
-| [jgraph/drawio](https://github.com/jgraph/drawio) | 9,702 | Edit shapes and connectors in native .drawio files |
+| [jgraph/drawio](https://github.com/jgraph/drawio) | 9,703 | Edit shapes and connectors in native .drawio files |
 | [gitbrent/PptxGenJS](https://github.com/gitbrent/PptxGenJS) | 6,437 | Generate native PowerPoint shapes and text from code |
 | [jgraph/drawio-mcp](https://github.com/jgraph/drawio-mcp) | 5,935 | Create and edit draw.io diagrams via MCP |
 | [pgf-tikz/pgf](https://github.com/pgf-tikz/pgf) | 1,380 | Maintain TikZ source and compile vector figures with LaTeX |

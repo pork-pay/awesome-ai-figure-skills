@@ -11,14 +11,14 @@
 <!-- stars:start -->
 ## 🏆 分类榜首
 
-GitHub Stars · 更新时间 2026-12-02 (UTC+8) · 覆盖 **91/97** · 榜首按已有 Stars 数据计算。
+GitHub Stars · 更新时间 2026-12-02 (UTC+8) · 覆盖 **97/97**
 
 | 分类 | 榜首仓库 | Stars | 数据覆盖 |
 | --- | --- | ---: | ---: |
-| [绘图技能与生成工具](./README.md#figure-skills-and-generators) | [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 7,721 | 23/28 |
-| [神经网络架构图](./README.md#neural-network-diagrams) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | 16/17 |
-| [Agent 论文图与工作流](./README.md#agent-figures-and-workflows) | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,744 | 13/13 |
-| [后训练方法与系统](./README.md#post-training-methods-and-systems) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,030 | 14/14 |
+| [绘图技能与生成工具](./README.md#figure-skills-and-generators) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,268 | 28/28 |
+| [神经网络架构图](./README.md#neural-network-diagrams) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | 17/17 |
+| [Agent 论文图与工作流](./README.md#agent-figures-and-workflows) | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,745 | 13/13 |
+| [后训练方法与系统](./README.md#post-training-methods-and-systems) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,032 | 14/14 |
 | [可编辑图与矢量工具](./README.md#editable-diagrams-and-vector-tools) | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | 13/13 |
 | [结果图与图表复现](./README.md#results-plots-and-figure-reproduction) | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | 55,212 | 11/11 |
 | [图形生成研究与基准](./README.md#figure-generation-research-and-benchmarks) | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | 1/1 |

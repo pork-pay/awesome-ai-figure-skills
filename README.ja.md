@@ -11,14 +11,14 @@
 <!-- stars:start -->
 ## 🏆 カテゴリ別ランキング
 
-GitHub Stars · 更新日 2026-12-02 (UTC+8) · 取得件数 **91/97** · スター数を取得できたリポジトリを集計しています。
+GitHub Stars · 更新日 2026-12-02 (UTC+8) · 取得件数 **97/97**
 
 | カテゴリ | 首位のリポジトリ | Stars | 取得件数 |
 | --- | --- | ---: | ---: |
-| [作図スキルと生成ツール](./README.md#figure-skills-and-generators) | [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 7,721 | 23/28 |
-| [ニューラルネットワーク構成図](./README.md#neural-network-diagrams) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | 16/17 |
-| [エージェントの図とワークフロー](./README.md#agent-figures-and-workflows) | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,744 | 13/13 |
-| [事後学習の手法とシステム](./README.md#post-training-methods-and-systems) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,030 | 14/14 |
+| [作図スキルと生成ツール](./README.md#figure-skills-and-generators) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,268 | 28/28 |
+| [ニューラルネットワーク構成図](./README.md#neural-network-diagrams) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | 17/17 |
+| [エージェントの図とワークフロー](./README.md#agent-figures-and-workflows) | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,745 | 13/13 |
+| [事後学習の手法とシステム](./README.md#post-training-methods-and-systems) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,032 | 14/14 |
 | [編集可能な図とベクターツール](./README.md#editable-diagrams-and-vector-tools) | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | 13/13 |
 | [実験結果のプロットと図の再現](./README.md#results-plots-and-figure-reproduction) | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | 55,212 | 11/11 |
 | [図の生成研究とベンチマーク](./README.md#figure-generation-research-and-benchmarks) | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | 1/1 |
