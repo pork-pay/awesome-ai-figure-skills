@@ -16,11 +16,11 @@
 | カテゴリ | 1位のリポジトリ | Stars | 全順位 |
 | --- | --- | ---: | --- |
 | 編集可能な図とベクターツール | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | [すべて見る →](./README.md#editable-diagrams-and-vector-tools) |
-| 事後学習の手法とシステム | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,032 | [すべて見る →](./README.md#post-training-methods-and-systems) |
 | エージェントの図とワークフロー | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,745 | [すべて見る →](./README.md#agent-figures-and-workflows) |
+| 事後学習の手法とシステム | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 80,633 | [すべて見る →](./README.md#post-training-methods-and-systems) |
 | 作図スキルと生成ツール | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,268 | [すべて見る →](./README.md#figure-skills-and-generators) |
-| 実験結果のプロットと図の再現 | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | 55,212 | [すべて見る →](./README.md#results-plots-and-figure-reproduction) |
-| ニューラルネットワーク構成図 | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | [すべて見る →](./README.md#neural-network-diagrams) |
+| ニューラルネットワーク構成図 | [openai/CLIP](https://github.com/openai/CLIP) | 34,690 | [すべて見る →](./README.md#neural-network-diagrams) |
+| 実験結果のプロットと図の再現 | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,585 | [すべて見る →](./README.md#results-plots-and-figure-reproduction) |
 | 図の生成研究とベンチマーク | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | [すべて見る →](./README.md#figure-generation-research-and-benchmarks) |
 
 更新日 2026-12-02 (UTC+8)
@@ -39,11 +39,11 @@ OpenTikZ の作図例と編集可能な TikZ ソース · [FlashAttention](https
 
 ## 目的からツールを選ぶ
 
-- [OpenTikZ](https://github.com/opentikz/opentikz) · TikZ のテンプレートやアイコンを使い、LaTeX で構成図や学習フローを編集できます。
-- [Research Draw.io Skill](https://github.com/QIANJINYDX/research-drawio-skill) · draw.io でブロック、ラベル、接続線を個別に編集できます。構成が決まっていれば直接作図できます。
-- [paper-to-figures](https://github.com/lancorrect/paper-to-figures) · PowerPoint で直接編集できる図形とテキストを出力します。
-- [CCF-Figure](https://github.com/Deepshare-Official/CCF-Figure) · 論文の貢献や手法の記述から、図の種類と構成を検討できます。
-- [PaperVizAgent](https://github.com/google-research/papervizagent) · 手法の記述と参考図からビジュアルの下書きを生成します。
-- [paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) · 論文の作図例とコードをもとに、統計グラフや実験結果のプロットを再現できます。
+- [PlotNeuralNet](https://github.com/HarisIqbal88/PlotNeuralNet) · TikZ と LaTeX で編集可能なニューラルネットワーク構成図を描きます。
+- [Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io) · 対話で draw.io ファイルを作り、ブロックや接続線を個別に編集できます。
+- [Paper2Any](https://github.com/OpenDCAI/Paper2Any) · 論文から編集可能な PowerPoint スライドや研究の概略図を生成します。
+- [Diagram Design](https://github.com/cathrynlavery/diagram-design) · システム構成図や概念図を自己完結型の HTML と SVG で作成します。
+- [PaperBanana](https://github.com/llmsresearch/paperbanana) · 手法の記述と参考図からビジュアルの下書きを生成します。
+- [paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) · 再現可能なコードで統計グラフや実験結果のプロットを作成します。
 
-推奨ツールは公開ドキュメントと出力形式をもとに選定しています。ランキングには実装の参考資料も含まれ、GitHub のスター数に基づいて毎日更新されます。全カタログは英語版で管理しています。
+掲載時に GitHub スターが 1,000 以上あり、論文の作図に関連する公式ドキュメント、論文、または作例があるリポジトリを対象としています。スター数は毎日更新されます。全カタログは英語版で管理しています。

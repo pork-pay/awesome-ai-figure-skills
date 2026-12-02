@@ -16,11 +16,11 @@
 | 分类 | 第一名仓库 | Stars | 完整排名 |
 | --- | --- | ---: | --- |
 | 可编辑图与矢量工具 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | [查看全部 →](./README.md#editable-diagrams-and-vector-tools) |
-| 后训练方法与系统 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,032 | [查看全部 →](./README.md#post-training-methods-and-systems) |
 | Agent 论文图与工作流 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,745 | [查看全部 →](./README.md#agent-figures-and-workflows) |
+| 后训练方法与系统 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 80,633 | [查看全部 →](./README.md#post-training-methods-and-systems) |
 | 绘图技能与生成工具 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,268 | [查看全部 →](./README.md#figure-skills-and-generators) |
-| 结果图与图表复现 | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | 55,212 | [查看全部 →](./README.md#results-plots-and-figure-reproduction) |
-| 神经网络架构图 | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | [查看全部 →](./README.md#neural-network-diagrams) |
+| 神经网络架构图 | [openai/CLIP](https://github.com/openai/CLIP) | 34,690 | [查看全部 →](./README.md#neural-network-diagrams) |
+| 结果图与图表复现 | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,585 | [查看全部 →](./README.md#results-plots-and-figure-reproduction) |
 | 图形生成研究与基准 | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | [查看全部 →](./README.md#figure-generation-research-and-benchmarks) |
 
 更新时间 2026-12-02 (UTC+8)
@@ -39,11 +39,11 @@ OpenTikZ 示例与可编辑 TikZ 源文件 · [FlashAttention](https://github.co
 
 ## 按需求选工具
 
-- [OpenTikZ](https://github.com/opentikz/opentikz) · 直接在 LaTeX 里编辑架构图和训练图，支持 TikZ 模板与图标。
-- [Research Draw.io Skill](https://github.com/QIANJINYDX/research-drawio-skill) · 在 draw.io 中单独移动模块、修改标签与连线。已有结构时可走直接绘图流程。
-- [paper-to-figures](https://github.com/lancorrect/paper-to-figures) · 输出可在 PowerPoint 内编辑的原生形状和文本，适合团队协作。
-- [CCF-Figure](https://github.com/Deepshare-Official/CCF-Figure) · 根据论文贡献与方法段落选择图的结构，整理构图需求。
-- [PaperVizAgent](https://github.com/google-research/papervizagent) · 从方法描述与参考图生成视觉草稿。
-- [paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) · 从论文图示例出发维护绘图代码，复现统计图和结果图。
+- [PlotNeuralNet](https://github.com/HarisIqbal88/PlotNeuralNet) · 用 TikZ 和 LaTeX 绘制可编辑的神经网络架构图。
+- [Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io) · 通过对话创建和修改原生 draw.io 文件，可继续移动模块和调整连线。
+- [Paper2Any](https://github.com/OpenDCAI/Paper2Any) · 从论文生成可编辑的 PowerPoint 幻灯片和研究示意图。
+- [Diagram Design](https://github.com/cathrynlavery/diagram-design) · 生成自包含的 HTML 和 SVG，适合概念图与系统架构图。
+- [PaperBanana](https://github.com/llmsresearch/paperbanana) · 根据方法描述和参考图生成视觉草稿。
+- [paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) · 用可复现的绘图代码制作统计图和结果图。
 
-推荐依据为项目文档和输出格式。榜单每天按 GitHub Stars 更新，包含用于参考的实现仓库。完整目录由英文版维护。
+上榜项目在审核时至少有 1,000 个 GitHub Stars，并提供与论文画图有关的上游文档、论文或示例。Stars 每日更新，完整目录由英文版维护。
