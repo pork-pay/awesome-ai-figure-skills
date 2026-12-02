@@ -11,16 +11,16 @@
 <!-- stars:start -->
 ## 🏆 分类榜首
 
-**收录仓库总榜第一** · [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) · **136,750 ★**
+**收录仓库总榜第一** · [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) · **136,751 ★**
 
 | 分类 | 第一名仓库 | Stars | 完整排名 |
 | --- | --- | ---: | --- |
-| 可编辑图与矢量工具 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,750 | [查看全部 →](#可编辑图与矢量工具) |
-| Agent 论文图与工作流 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,745 | [查看全部 →](#agent-论文图与工作流) |
-| 后训练方法与系统 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 80,633 | [查看全部 →](#后训练方法与系统) |
-| 绘图技能与生成工具 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 77,534 | [查看全部 →](#绘图技能与生成工具) |
+| 可编辑图与矢量工具 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | [查看全部 →](#可编辑图与矢量工具) |
+| Agent 论文图与工作流 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,747 | [查看全部 →](#agent-论文图与工作流) |
+| 后训练方法与系统 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 80,637 | [查看全部 →](#后训练方法与系统) |
+| 绘图技能与生成工具 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 77,546 | [查看全部 →](#绘图技能与生成工具) |
 | 神经网络架构图 | [openai/CLIP](https://github.com/openai/CLIP) | 34,690 | [查看全部 →](#神经网络架构图) |
-| 结果图与图表复现 | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,586 | [查看全部 →](#结果图与图表复现) |
+| 结果图与图表复现 | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,587 | [查看全部 →](#结果图与图表复现) |
 | 图形生成研究与基准 | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | [查看全部 →](#图形生成研究与基准) |
 
 更新时间 2026-12-02 (UTC+8)
@@ -53,9 +53,9 @@ OpenTikZ 示例与可编辑 TikZ 源文件 · [FlashAttention](https://github.co
 
 | 仓库 | Stars | 用途 |
 | --- | ---: | --- |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 77,534 | 用独立的 HTML 和 SVG 文件绘制系统架构、流程与概念图。[官方图库](https://cathrynlavery.github.io/diagram-design/) |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,271 | 生成科研示意图草稿，也可用代码绘制统计图。[示意图指南](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/docs/skill-guides/scientific-schematics.md) |
-| [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37,303 | 通过对话或 MCP 创建和修改原生 draw.io 文件。[演示与安装](https://github.com/DayuanJiang/next-ai-draw-io#readme) |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 77,546 | 用独立的 HTML 和 SVG 文件绘制系统架构、流程与概念图。[官方图库](https://cathrynlavery.github.io/diagram-design/) |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,275 | 生成科研示意图草稿，也可用代码绘制统计图。[示意图指南](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/docs/skill-guides/scientific-schematics.md) |
+| [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37,305 | 通过对话或 MCP 创建和修改原生 draw.io 文件。[演示与安装](https://github.com/DayuanJiang/next-ai-draw-io#readme) |
 | [yizhiyanhua-ai/fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | 12,115 | 从文字生成技术架构与 Agent 工作流图，支持 SVG 和 PNG。[示例与安装](https://github.com/yizhiyanhua-ai/fireworks-tech-graph#readme) |
 | [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | 11,089 | 将描述或代码转换为可编辑的 draw.io 架构图，并校验图的结构。[示例与导出](https://github.com/Agents365-ai/drawio-skill#readme) |
 | [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 7,721 | 原论文项目入口与作者更新，官方实现见 PaperVizAgent。[论文](https://arxiv.org/abs/2601.23265) · [官方实现](https://github.com/google-research/papervizagent) |
@@ -63,7 +63,7 @@ OpenTikZ 示例与可编辑 TikZ 源文件 · [FlashAttention](https://github.co
 | [OpenDCAI/Paper2Any](https://github.com/OpenDCAI/Paper2Any) | 2,833 | 从论文生成可编辑科研配图与技术路线图。[演示与导出格式](https://github.com/OpenDCAI/Paper2Any#readme) |
 | [llmsresearch/paperbanana](https://github.com/llmsresearch/paperbanana) | 2,514 | PaperBanana 社区实现，提供 CLI、MCP 和 Claude Code Skills |
 | [ResearAI/AutoFigure](https://github.com/ResearAI/AutoFigure) | 1,968 | 从科学文本生成研究插图 |
-| [yejy53/Editable-Design](https://github.com/yejy53/Editable-Design) | 1,286 | 参考图驱动的可编辑设计工作流 |
+| [yejy53/Editable-Design](https://github.com/yejy53/Editable-Design) | 1,287 | 参考图驱动的可编辑设计工作流 |
 | [Trae1ounG/paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) | 1,005 | 顶会论文图表复现与科研绘图 Skill |
 
 ## 神经网络架构图
@@ -71,7 +71,7 @@ OpenTikZ 示例与可编辑 TikZ 源文件 · [FlashAttention](https://github.co
 | 仓库 | Stars | 用途 |
 | --- | ---: | --- |
 | [openai/CLIP](https://github.com/openai/CLIP) | 34,690 | 双塔图文编码与对比学习示意的源项目。[ICML 论文](https://proceedings.mlr.press/v139/radford21a.html) |
-| [lutzroeder/netron](https://github.com/lutzroeder/netron) | 33,754 | 从真实模型文件检查节点、连接和张量形状 |
+| [lutzroeder/netron](https://github.com/lutzroeder/netron) | 33,756 | 从真实模型文件检查节点、连接和张量形状 |
 | [HarisIqbal88/PlotNeuralNet](https://github.com/HarisIqbal88/PlotNeuralNet) | 25,125 | 用 LaTeX/TikZ 源文件绘制 CNN 等网络结构 |
 | [dair-ai/ML-Visuals](https://github.com/dair-ai/ML-Visuals) | 17,467 | 机器学习论文和演示可复用的可视化素材 |
 | [facebookresearch/dinov2](https://github.com/facebookresearch/dinov2) | 13,586 | 自监督视觉模型和特征可视化参考 |
@@ -90,14 +90,14 @@ OpenTikZ 示例与可编辑 TikZ 源文件 · [FlashAttention](https://github.co
 
 | 仓库 | Stars | 用途 |
 | --- | ---: | --- |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,745 | 软件 Agent 与执行环境交互的系统参考。[论文](https://arxiv.org/abs/2407.16741) |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,747 | 软件 Agent 与执行环境交互的系统参考。[论文](https://arxiv.org/abs/2407.16741) |
 | [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 71,553 | 软件开发角色分工与工作流参考 |
 | [microsoft/autogen](https://github.com/microsoft/autogen) | 61,966 | 多 Agent 协作和消息路由参考 |
-| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 61,432 | 多 Agent 角色、任务和编排参考 |
-| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,106 | RAG 数据索引、检索和生成流程参考 |
-| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 45,707 | 有状态 Agent 图、分支和循环工作流参考 |
-| [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | 39,344 | 语言模型模块与优化管线参考 |
-| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 31,747 | 参考规划、子 Agent 分工和上下文管理流程。[架构与示例](https://github.com/langchain-ai/deepagents#readme) |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 61,433 | 多 Agent 角色、任务和编排参考 |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,107 | RAG 数据索引、检索和生成流程参考 |
+| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 45,708 | 有状态 Agent 图、分支和循环工作流参考 |
+| [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | 39,345 | 语言模型模块与优化管线参考 |
+| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 31,749 | 参考规划、子 Agent 分工和上下文管理流程。[架构与示例](https://github.com/langchain-ai/deepagents#readme) |
 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | 30,982 | Agent 交接、工具调用与运行轨迹参考 |
 | [huggingface/smolagents](https://github.com/huggingface/smolagents) | 30,629 | 参考代码执行、工具调用和 Agent 循环。[官方文档](https://huggingface.co/docs/smolagents/en/index) |
 | [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 20,910 | 代码 Agent 与工具环境循环参考 |
@@ -108,9 +108,9 @@ OpenTikZ 示例与可编辑 TikZ 源文件 · [FlashAttention](https://github.co
 
 | 仓库 | Stars | 用途 |
 | --- | ---: | --- |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 80,633 | 高效微调和强化学习训练流程参考 |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 80,637 | 高效微调和强化学习训练流程参考 |
 | [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 76,356 | SFT、偏好优化与模型微调流程参考 |
-| [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | 43,384 | 分布式训练与 ZeRO 切分示意参考 |
+| [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | 43,383 | 分布式训练与 ZeRO 切分示意参考 |
 | [verl-project/verl](https://github.com/verl-project/verl) | 24,435 | RL 后训练的采样与更新拓扑参考。[HybridFlow 论文](https://arxiv.org/abs/2409.19256) |
 | [huggingface/peft](https://github.com/huggingface/peft) | 21,940 | LoRA 等参数高效微调模块参考。[方法指南](https://huggingface.co/docs/peft/index) |
 | [huggingface/trl](https://github.com/huggingface/trl) | 19,888 | SFT、DPO、PPO、GRPO 等训练方法参考 |
@@ -126,10 +126,10 @@ OpenTikZ 示例与可编辑 TikZ 源文件 · [FlashAttention](https://github.co
 
 | 仓库 | Stars | 用途 |
 | --- | ---: | --- |
-| [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,750 | 支持逐对象编辑和 .excalidraw 源文件 |
-| [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) | 91,326 | 文本定义流程、时序和状态图，可导出 SVG |
-| [tldraw/tldraw](https://github.com/tldraw/tldraw) | 51,701 | 可编程画布和独立图元编辑 |
-| [manimcommunity/manim](https://github.com/manimcommunity/manim) | 43,225 | 用代码生成机制演示、动画与静态帧 |
+| [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | 支持逐对象编辑和 .excalidraw 源文件 |
+| [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) | 91,327 | 文本定义流程、时序和状态图，可导出 SVG |
+| [tldraw/tldraw](https://github.com/tldraw/tldraw) | 51,702 | 可编程画布和独立图元编辑 |
+| [manimcommunity/manim](https://github.com/manimcommunity/manim) | 43,226 | 用代码生成机制演示、动画与静态帧 |
 | [mingrammer/diagrams](https://github.com/mingrammer/diagrams) | 42,840 | Python 定义系统架构图，适合组件和服务拓扑 |
 | [xyflow/xyflow](https://github.com/xyflow/xyflow) | 39,238 | 用 React 或 Svelte 构建交互式节点与连线图。[React Flow 示例](https://reactflow.dev/examples) |
 | [d2lang/d2](https://github.com/d2lang/d2) | 26,011 | 文本定义系统图并导出 SVG |
@@ -145,7 +145,7 @@ OpenTikZ 示例与可编辑 TikZ 源文件 · [FlashAttention](https://github.co
 
 | 仓库 | Stars | 用途 |
 | --- | ---: | --- |
-| [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,586 | 消融、学习曲线和多面板统计图，可导出 PDF/SVG |
+| [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,587 | 消融、学习曲线和多面板统计图，可导出 PDF/SVG |
 | [plotly/plotly.py](https://github.com/plotly/plotly.py) | 18,960 | 交互式结果探索，也可通过 Kaleido 导出静态图 |
 | [mwaskom/seaborn](https://github.com/mwaskom/seaborn) | 14,131 | 统计分布、多组对比和置信区间可视化 |
 | [rougier/scientific-visualization-book](https://github.com/rougier/scientific-visualization-book) | 11,744 | 科学可视化教材，含完整绘图示例 |
