@@ -49,6 +49,7 @@ OpenTikZ examples with editable TikZ sources · [FlashAttention](https://github.
 | A method overview in a PowerPoint deck | [Paper2Any](https://github.com/OpenDCAI/Paper2Any) | Editable PowerPoint slides |
 | A vector diagram for concept or architecture figures | [Diagram Design](https://github.com/cathrynlavery/diagram-design) | Self-contained HTML with SVG |
 | A reference-guided visual draft | [PaperBanana](https://github.com/llmsresearch/paperbanana) | Diagram drafts and a reference-driven workflow |
+| A polished multi-panel manuscript figure | [Nature Figure](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-figure/README.md) | Python or R sources and vector export |
 | Results plots backed by your data | [paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) and [Matplotlib](https://github.com/matplotlib/matplotlib) | Reproducible plotting code |
 
 Ranked entries have **1,000+ GitHub Stars at review time** and upstream documentation, a paper, or examples relevant to paper figures. Method repositories are included when they provide a concrete reference for drawing or verifying a figure.
@@ -73,6 +74,8 @@ Installable skills, paper-to-figure systems, and related indexes.
 | [ResearAI/AutoFigure](https://github.com/ResearAI/AutoFigure) | 1,968 | Generate illustrations from scientific text |
 | [yejy53/Editable-Design](https://github.com/yejy53/Editable-Design) | 1,287 | Reference-driven editable design workflow |
 | [Trae1ounG/paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) | 1,005 | Recreate paper figures and plots from conference examples |
+| [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) | — | Draw and revise editable Excalidraw diagrams through an agent with a live canvas. [Setup and examples](https://github.com/yctimlin/mcp_excalidraw#readme) |
+| [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | — | Create and audit publication figures in Python or R, including multi-panel layouts and vector export. [Figure skill guide](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-figure/README.md) |
 
 ## Neural Network Diagrams
 
@@ -96,6 +99,7 @@ Draw architectures and cross-check model operators, tensor shapes, and connectio
 | [szagoruyko/pytorchviz](https://github.com/szagoruyko/pytorchviz) | 3,503 | Visualize PyTorch autograd graphs |
 | [gwding/draw_convnet](https://github.com/gwding/draw_convnet) | 2,868 | Draw convolutional network diagrams from scripts |
 | [mert-kurttutan/torchview](https://github.com/mert-kurttutan/torchview) | 1,094 | Visualize PyTorch forward graphs with tensor shapes |
+| [Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention) | — | Reference for visualizing tiled attention and transfers between GPU memory levels. [FlashAttention paper](https://arxiv.org/abs/2205.14135) |
 
 ## Agent Figures and Workflows
 
@@ -137,6 +141,8 @@ Use these implementations to trace data flow, rollouts, rewards, and policy upda
 | [hao-ai-lab/FastVideo](https://github.com/hao-ai-lab/FastVideo) | 4,867 | Reference for video model training and inference |
 | [allenai/open-instruct](https://github.com/allenai/open-instruct) | 3,955 | Reference for instruction tuning and post-training |
 | [NVIDIA-NeMo/RL](https://github.com/NVIDIA-NeMo/RL) | 2,175 | Reference for distributed LLM post-training and RLHF |
+| [huggingface/open-r1](https://github.com/huggingface/open-r1) | — | Reproduction recipes for drawing reasoning model distillation, SFT, and GRPO workflows. [Training recipes](https://github.com/huggingface/open-r1#readme) |
+| [PKU-Alignment/safe-rlhf](https://github.com/PKU-Alignment/safe-rlhf) | — | Reference for diagrams that distinguish reward and safety cost models in RLHF. [Safe RLHF paper](https://arxiv.org/abs/2310.12773) |
 
 ## Editable Diagrams and Vector Tools
 
@@ -158,6 +164,10 @@ Keep the native source so you can move blocks, rewire arrows, and adjust typogra
 | [jgraph/drawio-mcp](https://github.com/jgraph/drawio-mcp) | 5,935 | Create and edit draw.io diagrams via MCP |
 | [cetz-package/cetz](https://github.com/cetz-package/cetz) | 1,887 | Define scientific diagrams in editable Typst source. [Upstream gallery](https://github.com/cetz-package/cetz#examples) |
 | [pgf-tikz/pgf](https://github.com/pgf-tikz/pgf) | 1,380 | Maintain TikZ source and compile vector figures with LaTeX |
+| [antvis/G6](https://github.com/antvis/G6) | — | Build interactive graphs for multi-agent connections, dependencies, and system topology. [Official examples](https://g6.antv.antgroup.com/en/examples) |
+| [kieler/elkjs](https://github.com/kieler/elkjs) | — | Lay out directed and hierarchical graphs in JavaScript, including routed edges. [Layered layout reference](https://eclipse.dev/elk/reference/algorithms/org-eclipse-elk-layered.html) |
+| [xflr6/graphviz](https://github.com/xflr6/graphviz) | — | Write editable DOT graphs in Python and render model, dependency, or workflow diagrams to SVG. [Python examples and formats](https://graphviz.readthedocs.io/en/stable/manual.html) |
+| [yuzutech/kroki](https://github.com/yuzutech/kroki) | — | Render text-based diagrams such as Graphviz, D2, and PlantUML from a common API. [Supported formats and examples](https://kroki.io/) |
 
 ## Results Plots and Figure Reproduction
 
@@ -177,6 +187,10 @@ Tools and examples for ablations, learning curves, error bars, and qualitative c
 | [pyvista/pyvista](https://github.com/pyvista/pyvista) | 3,890 | Visualize meshes, volumetric data, and 3D results |
 | [holoviz/datashader](https://github.com/holoviz/datashader) | 3,574 | Visualize large point datasets and distributions |
 | [rougier/matplotlib-tutorial](https://github.com/rougier/matplotlib-tutorial) | 3,181 | Matplotlib examples for layout, styling, and plot elements |
+| [bokeh/bokeh](https://github.com/bokeh/bokeh) | — | Build interactive linked plots in Python for exploring time series, embeddings, and experimental results. [Example gallery](https://docs.bokeh.org/en/latest/docs/gallery.html) |
+| [holoviz/holoviews](https://github.com/holoviz/holoviews) | — | Compose and explore linked statistical and scientific views declaratively in Python. [Example gallery](https://holoviews.org/gallery/index.html) |
+| [jokergoo/ComplexHeatmap](https://github.com/jokergoo/ComplexHeatmap) | — | Compose annotated heatmaps for model comparisons, ablations, and other matrix results in R. [Reference book and examples](https://jokergoo.github.io/ComplexHeatmap-reference/book/) |
+| [thomasp85/patchwork](https://github.com/thomasp85/patchwork) | — | Combine ggplot2 figures into labeled panels with aligned axes and shared legends. [Layout guide](https://patchwork.data-imaginist.com/articles/guides/layout.html) |
 
 ## Figure Generation Research and Benchmarks
 
@@ -185,6 +199,7 @@ Research repositories for diagram generation, chart understanding, and vectoriza
 | Repository | Stars | Use case |
 | --- | ---: | --- |
 | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | SVG generation research for vector graphics. [CVPR paper and source examples](https://github.com/joanrod/star-vector#readme) |
+| [alexandre01/deepsvg](https://github.com/alexandre01/deepsvg) | — | NeurIPS work on generating, interpolating, and animating vector graphics from SVG data. [DeepSVG paper](https://arxiv.org/abs/2007.11301) |
 
 ## Contribute
 
