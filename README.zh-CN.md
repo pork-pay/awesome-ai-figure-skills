@@ -11,16 +11,16 @@
 <!-- stars:start -->
 ## 🏆 分类榜首
 
-**收录仓库总榜第一** · [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) · **136,751 ★**
+**收录仓库总榜第一** · [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) · **136,750 ★**
 
 | 分类 | 第一名仓库 | Stars | 完整排名 |
 | --- | --- | ---: | --- |
-| 可编辑图与矢量工具 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | [查看全部 →](./README.md#editable-diagrams-and-vector-tools) |
+| 可编辑图与矢量工具 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,750 | [查看全部 →](./README.md#editable-diagrams-and-vector-tools) |
 | Agent 论文图与工作流 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,745 | [查看全部 →](./README.md#agent-figures-and-workflows) |
 | 后训练方法与系统 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 80,633 | [查看全部 →](./README.md#post-training-methods-and-systems) |
-| 绘图技能与生成工具 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,268 | [查看全部 →](./README.md#figure-skills-and-generators) |
+| 绘图技能与生成工具 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 77,534 | [查看全部 →](./README.md#figure-skills-and-generators) |
 | 神经网络架构图 | [openai/CLIP](https://github.com/openai/CLIP) | 34,690 | [查看全部 →](./README.md#neural-network-diagrams) |
-| 结果图与图表复现 | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,585 | [查看全部 →](./README.md#results-plots-and-figure-reproduction) |
+| 结果图与图表复现 | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,586 | [查看全部 →](./README.md#results-plots-and-figure-reproduction) |
 | 图形生成研究与基准 | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | [查看全部 →](./README.md#figure-generation-research-and-benchmarks) |
 
 更新时间 2026-12-02 (UTC+8)
