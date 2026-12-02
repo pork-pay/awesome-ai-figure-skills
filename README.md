@@ -2,6 +2,27 @@
 
 面向 AI 论文作者的绘图资源索引。按图的用途选工具、找参考、检查可编辑源文件。当前收录 **91 个 GitHub 仓库**。
 
+[![Daily Stars refresh](https://github.com/pork-pay/awesome-ai-figure-skills/actions/workflows/stars.yml/badge.svg)](https://github.com/pork-pay/awesome-ai-figure-skills/actions/workflows/stars.yml)
+
+<!-- stars:start -->
+## 🏆 分类 Stars 榜首
+
+GitHub Stars · 2026-12-02（北京时间） · 数据覆盖 **29/91**。 榜首按已有快照计算。
+
+| 分类 | 当前榜首 | Stars | 数据覆盖 |
+| --- | --- | ---: | ---: |
+| 论文绘图 Skill 与自动配图 | [Haojae/scipilot-figure-skill](https://github.com/Haojae/scipilot-figure-skill) | 2,949 | 6/23 |
+| AI 网络架构图 | [HarisIqbal88/PlotNeuralNet](https://github.com/HarisIqbal88/PlotNeuralNet) | 25,125 | 7/16 |
+| Agent 论文图与系统流程 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 45,705 | 3/13 |
+| 后训练方法图与训练系统 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 80,632 | 5/14 |
+| 可编辑流程图与矢量制图 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,750 | 5/13 |
+| 结果图与论文风格复现 | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,585 | 3/11 |
+| 图形生成研究与基准 | — | — | 0/1 |
+
+<!-- stars:end -->
+
+## 按需求找工具
+
 | 要画什么 | 从这里开始 |
 | --- | --- |
 | Transformer、DiT、CNN 架构图 | [OpenTikZ](https://github.com/opentikz/opentikz) 找模板，[Torchview](https://github.com/mert-kurttutan/torchview) 核对前向节点和张量形状 |
@@ -10,7 +31,7 @@
 | 可编辑论文主图 | [Codex Paper Figure](https://github.com/pengqianhan/codex-paper-figure-skill) 走 draw.io，[paper-to-figures](https://github.com/lancorrect/paper-to-figures) 走 PowerPoint，[OpenTikZ](https://github.com/opentikz/opentikz) 走 LaTeX |
 | 结果图、消融和学习曲线 | [paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) 找复现示例，[Matplotlib](https://github.com/matplotlib/matplotlib) 维护绘图代码 |
 
-目录各表按已获取的 Stars 降序列出，快照为 **2026-12-02**。空值用「—」表示。条目来自项目公开文档或仓库资料。安装兼容性、API 费用与可编辑性以各项目文档为准。
+榜单按已收录仓库的 GitHub Stars 排序，每天北京时间 09:23 由 GitHub Actions 计划刷新。空值用「—」表示。条目来自项目公开文档或仓库资料。安装兼容性、API 费用与可编辑性以各项目文档为准。
 
 ## 论文绘图 Skill 与自动配图
 
