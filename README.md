@@ -163,7 +163,7 @@ Keep the native source so you can move blocks, rewire arrows, and adjust typogra
 | --- | ---: | --- |
 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | Edit individual objects and save native .excalidraw files |
 | [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) | 91,326 | Define flowcharts, sequence diagrams, and state graphs as text |
-| [typst/typst](https://github.com/typst/typst) | 57,630 | Typesetting and programmable vector graphics for papers |
+| [typst/typst](https://github.com/typst/typst) | 57,631 | Typesetting and programmable vector graphics for papers |
 | [tldraw/tldraw](https://github.com/tldraw/tldraw) | 51,701 | Programmable canvas with editable diagram objects |
 | [manimcommunity/manim](https://github.com/manimcommunity/manim) | 43,225 | Create animated explanations and still frames from code |
 | [mingrammer/diagrams](https://github.com/mingrammer/diagrams) | 42,840 | Define system components and service topology in Python |
