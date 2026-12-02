@@ -21,10 +21,10 @@ CATEGORIES = {
     "Figure Generation Research and Benchmarks": ("图形生成研究与基准", "図の生成研究とベンチマーク", "그림 생성 연구와 벤치마크"),
 }
 EDITIONS = (
-    ("README.md", "Category Leaders", "Category | Top repository | Stars | Coverage", "Snapshot", "Coverage", "Leaders are based on the repositories with available counts."),
-    ("README.zh-CN.md", "分类榜首", "分类 | 榜首仓库 | Stars | 数据覆盖", "更新时间", "覆盖", "榜首按已有 Stars 数据计算。"),
-    ("README.ja.md", "カテゴリ別ランキング", "カテゴリ | 首位のリポジトリ | Stars | 取得件数", "更新日", "取得件数", "スター数を取得できたリポジトリを集計しています。"),
-    ("README.ko.md", "카테고리별 순위", "카테고리 | 1위 저장소 | Stars | 집계 범위", "업데이트", "집계 범위", "스타 수를 확인한 저장소를 기준으로 집계합니다."),
+    ("README.md", "Category Leaders", "Category | #1 Repository | Stars | Full ranking", "Most stars in this catalog", "View all", "Updated", "Some star counts are unavailable."),
+    ("README.zh-CN.md", "分类榜首", "分类 | 第一名仓库 | Stars | 完整排名", "收录仓库总榜第一", "查看全部", "更新时间", "部分仓库的 Stars 暂未获取。"),
+    ("README.ja.md", "カテゴリ別ランキング", "カテゴリ | 1位のリポジトリ | Stars | 全順位", "収録リポジトリの総合1位", "すべて見る", "更新日", "一部のスター数を取得できませんでした。"),
+    ("README.ko.md", "카테고리별 순위", "카테고리 | 1위 저장소 | Stars | 전체 순위", "수록 저장소 종합 1위", "전체 보기", "업데이트", "일부 저장소의 스타 수를 확인할 수 없습니다."),
 )
 
 
@@ -48,9 +48,8 @@ def refresh_catalog(readme, fetch):
         rows.sort(key=lambda row: (row[0] is None, -(row[0] or 0), row[2].lower()))
         known = sum(row[0] is not None for row in rows)
         count, label, repo, _ = rows[0]
-        leader = f"[{label}](https://github.com/{repo})" if known else "—"
-        stars = f"{count:,}" if known else "—"
-        standings.append((title, leader, stars, known, len(rows)))
+        leader = f"[{label}](https://github.com/{repo})" if count is not None else "—"
+        standings.append((title, leader, count, known == len(rows)))
         table = "\n".join(
             f"| [{label}](https://github.com/{repo}) | {f'{count:,}' if count is not None else '—'} | {description} |"
             for count, label, repo, description in rows
@@ -62,22 +61,26 @@ def refresh_catalog(readme, fetch):
 
 
 def insert_leaderboard(readme, standings, date, edition):
-    _, title, columns, snapshot_label, coverage_label, incomplete = EDITIONS[edition]
-    known = sum(row[3] for row in standings)
-    total = sum(row[4] for row in standings)
-    note = f"GitHub Stars · {snapshot_label} {date} (UTC+8) · {coverage_label} **{known}/{total}**"
-    if known < total:
+    _, title, columns, overall_label, view_all, snapshot_label, incomplete = EDITIONS[edition]
+    note = f"{snapshot_label} {date} (UTC+8)"
+    if not all(complete for _, _, _, complete in standings):
         note += f" · {incomplete}"
+    ranked = sorted(standings, key=lambda row: -row[2] if row[2] is not None else 1)
+    _, winner, winning_count, _ = ranked[0]
+    overall = []
+    if winning_count is not None:
+        overall = [f"**{overall_label}** · {winner} · **{winning_count:,} ★**", ""]
     leaders = []
-    for category, leader, stars, count, size in standings:
+    for category, leader, count, _ in ranked:
         label = CATEGORIES[category][edition - 1] if edition and category in CATEGORIES else category
         anchor = category.lower().replace(" ", "-")
         prefix = "./README.md" if edition else ""
-        leaders.append(f"| [{label}]({prefix}#{anchor}) | {leader} | {stars} | {count}/{size} |")
+        stars = f"{count:,}" if count is not None else "—"
+        leaders.append(f"| {label} | {leader} | {stars} | [{view_all} →]({prefix}#{anchor}) |")
     board = "\n".join([
-        "<!-- stars:start -->", f"## 🏆 {title}", "", note, "",
-        f"| {columns} |", "| --- | --- | ---: | ---: |",
-        *leaders, "", "<!-- stars:end -->",
+        "<!-- stars:start -->", f"## 🏆 {title}", "", *overall,
+        f"| {columns} |", "| --- | --- | ---: | --- |",
+        *leaders, "", note, "", "<!-- stars:end -->",
     ])
     result, replacements = MARKERS.subn(lambda _: board, readme)
     if replacements != 1:

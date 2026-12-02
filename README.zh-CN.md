@@ -11,17 +11,19 @@
 <!-- stars:start -->
 ## 🏆 分类榜首
 
-GitHub Stars · 更新时间 2026-12-02 (UTC+8) · 覆盖 **97/97**
+**收录仓库总榜第一** · [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) · **136,751 ★**
 
-| 分类 | 榜首仓库 | Stars | 数据覆盖 |
-| --- | --- | ---: | ---: |
-| [绘图技能与生成工具](./README.md#figure-skills-and-generators) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,268 | 28/28 |
-| [神经网络架构图](./README.md#neural-network-diagrams) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | 17/17 |
-| [Agent 论文图与工作流](./README.md#agent-figures-and-workflows) | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,745 | 13/13 |
-| [后训练方法与系统](./README.md#post-training-methods-and-systems) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,032 | 14/14 |
-| [可编辑图与矢量工具](./README.md#editable-diagrams-and-vector-tools) | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | 13/13 |
-| [结果图与图表复现](./README.md#results-plots-and-figure-reproduction) | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | 55,212 | 11/11 |
-| [图形生成研究与基准](./README.md#figure-generation-research-and-benchmarks) | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | 1/1 |
+| 分类 | 第一名仓库 | Stars | 完整排名 |
+| --- | --- | ---: | --- |
+| 可编辑图与矢量工具 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | [查看全部 →](./README.md#editable-diagrams-and-vector-tools) |
+| 后训练方法与系统 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,032 | [查看全部 →](./README.md#post-training-methods-and-systems) |
+| Agent 论文图与工作流 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,745 | [查看全部 →](./README.md#agent-figures-and-workflows) |
+| 绘图技能与生成工具 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,268 | [查看全部 →](./README.md#figure-skills-and-generators) |
+| 结果图与图表复现 | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | 55,212 | [查看全部 →](./README.md#results-plots-and-figure-reproduction) |
+| 神经网络架构图 | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | [查看全部 →](./README.md#neural-network-diagrams) |
+| 图形生成研究与基准 | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | [查看全部 →](./README.md#figure-generation-research-and-benchmarks) |
+
+更新时间 2026-12-02 (UTC+8)
 
 <!-- stars:end -->
 

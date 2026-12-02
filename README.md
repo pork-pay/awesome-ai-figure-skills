@@ -14,17 +14,19 @@
 <!-- stars:start -->
 ## 🏆 Category Leaders
 
-GitHub Stars · Snapshot 2026-12-02 (UTC+8) · Coverage **97/97**
+**Most stars in this catalog** · [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) · **136,751 ★**
 
-| Category | Top repository | Stars | Coverage |
-| --- | --- | ---: | ---: |
-| [Figure Skills and Generators](#figure-skills-and-generators) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,268 | 28/28 |
-| [Neural Network Diagrams](#neural-network-diagrams) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | 17/17 |
-| [Agent Figures and Workflows](#agent-figures-and-workflows) | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,745 | 13/13 |
-| [Post-Training Methods and Systems](#post-training-methods-and-systems) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,032 | 14/14 |
-| [Editable Diagrams and Vector Tools](#editable-diagrams-and-vector-tools) | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | 13/13 |
-| [Results Plots and Figure Reproduction](#results-plots-and-figure-reproduction) | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | 55,212 | 11/11 |
-| [Figure Generation Research and Benchmarks](#figure-generation-research-and-benchmarks) | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | 1/1 |
+| Category | #1 Repository | Stars | Full ranking |
+| --- | --- | ---: | --- |
+| Editable Diagrams and Vector Tools | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | [View all →](#editable-diagrams-and-vector-tools) |
+| Post-Training Methods and Systems | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,032 | [View all →](#post-training-methods-and-systems) |
+| Agent Figures and Workflows | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,745 | [View all →](#agent-figures-and-workflows) |
+| Figure Skills and Generators | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,268 | [View all →](#figure-skills-and-generators) |
+| Results Plots and Figure Reproduction | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | 55,212 | [View all →](#results-plots-and-figure-reproduction) |
+| Neural Network Diagrams | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | [View all →](#neural-network-diagrams) |
+| Figure Generation Research and Benchmarks | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | [View all →](#figure-generation-research-and-benchmarks) |
+
+Updated 2026-12-02 (UTC+8)
 
 <!-- stars:end -->
 

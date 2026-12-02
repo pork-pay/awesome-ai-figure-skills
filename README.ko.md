@@ -11,17 +11,19 @@
 <!-- stars:start -->
 ## 🏆 카테고리별 순위
 
-GitHub Stars · 업데이트 2026-12-02 (UTC+8) · 집계 범위 **97/97**
+**수록 저장소 종합 1위** · [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) · **136,751 ★**
 
-| 카테고리 | 1위 저장소 | Stars | 집계 범위 |
-| --- | --- | ---: | ---: |
-| [그림 스킬과 생성 도구](./README.md#figure-skills-and-generators) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,268 | 28/28 |
-| [신경망 구조도](./README.md#neural-network-diagrams) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | 17/17 |
-| [에이전트 그림과 워크플로](./README.md#agent-figures-and-workflows) | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,745 | 13/13 |
-| [후학습 방법과 시스템](./README.md#post-training-methods-and-systems) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,032 | 14/14 |
-| [편집 가능한 도식과 벡터 도구](./README.md#editable-diagrams-and-vector-tools) | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | 13/13 |
-| [결과 그래프와 그림 재현](./README.md#results-plots-and-figure-reproduction) | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | 55,212 | 11/11 |
-| [그림 생성 연구와 벤치마크](./README.md#figure-generation-research-and-benchmarks) | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | 1/1 |
+| 카테고리 | 1위 저장소 | Stars | 전체 순위 |
+| --- | --- | ---: | --- |
+| 편집 가능한 도식과 벡터 도구 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,751 | [전체 보기 →](./README.md#editable-diagrams-and-vector-tools) |
+| 후학습 방법과 시스템 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,032 | [전체 보기 →](./README.md#post-training-methods-and-systems) |
+| 에이전트 그림과 워크플로 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,745 | [전체 보기 →](./README.md#agent-figures-and-workflows) |
+| 그림 스킬과 생성 도구 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,268 | [전체 보기 →](./README.md#figure-skills-and-generators) |
+| 결과 그래프와 그림 재현 | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | 55,212 | [전체 보기 →](./README.md#results-plots-and-figure-reproduction) |
+| 신경망 구조도 | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 34,998 | [전체 보기 →](./README.md#neural-network-diagrams) |
+| 그림 생성 연구와 벤치마크 | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,659 | [전체 보기 →](./README.md#figure-generation-research-and-benchmarks) |
+
+업데이트 2026-12-02 (UTC+8)
 
 <!-- stars:end -->
 
