@@ -5,6 +5,7 @@ import json
 import os
 from pathlib import Path
 import re
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 README = Path(__file__).resolve().parents[1] / "README.md"
@@ -13,7 +14,7 @@ MARKERS = re.compile(r"<!-- stars:start -->.*?<!-- stars:end -->", re.S)
 
 
 def refresh(readme, fetch=None):
-    updated = 0
+    covered = 0
     total = 0
     leaders = []
     sections = re.split(r"(?m)(^## .+\n)", readme)
@@ -29,10 +30,10 @@ def refresh(readme, fetch=None):
             count = int(original.replace(",", "")) if original != "—" else None
             if fetch is not None:
                 count = fetch(repo)
-                updated += 1
             rows.append((count, label, repo, description))
         rows.sort(key=lambda row: (row[0] is None, -(row[0] or 0), row[2].lower()))
         known = sum(row[0] is not None for row in rows)
+        covered += known
         total += len(rows)
         count, label, repo, _ = rows[0]
         leader = f"[{label}](https://github.com/{repo})" if known else "—"
@@ -46,13 +47,12 @@ def refresh(readme, fetch=None):
     if not total:
         raise ValueError("No catalog entries found")
     date = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).date()
-    coverage = f"数据覆盖 **{sum(int(line.rsplit('|', 2)[1].strip().split('/')[0]) for line in leaders)}/{total}**。"
-    note = f"GitHub Stars · {date}（北京时间） · {coverage}"
-    if updated != total:
-        note += " 榜首按已有快照计算。"
+    note = f"GitHub Stars · Snapshot {date} (UTC+8) · Coverage **{covered}/{total}**."
+    if covered < total:
+        note += " Leaders are based on the repositories with available counts."
     board = "\n".join([
-        "<!-- stars:start -->", "## 🏆 分类 Stars 榜首", "", note, "",
-        "| 分类 | 当前榜首 | Stars | 数据覆盖 |", "| --- | --- | ---: | ---: |",
+        "<!-- stars:start -->", "## 🏆 Category Leaders", "", note, "",
+        "| Category | Top repository | Stars | Coverage |", "| --- | --- | ---: | ---: |",
         *leaders, "", "<!-- stars:end -->",
     ])
     result, replacements = MARKERS.subn(lambda _: board, "".join(sections))
@@ -70,8 +70,13 @@ def github_stars(repo):
             "User-Agent": "awesome-ai-figure-skills",
         },
     )
-    with urlopen(request, timeout=20) as response:
-        return json.load(response)["stargazers_count"]
+    try:
+        with urlopen(request, timeout=20) as response:
+            return json.load(response)["stargazers_count"]
+    except HTTPError as exc:
+        if exc.code in (404, 410):
+            return None
+        raise
 
 
 if __name__ == "__main__":
