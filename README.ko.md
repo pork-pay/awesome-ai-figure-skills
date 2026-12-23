@@ -11,19 +11,19 @@
 <!-- stars:start -->
 ## 🏆 카테고리별 순위
 
-**수록 저장소 종합 1위** · [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) · **137,838 ★**
+**수록 저장소 종합 1위** · [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) · **137,900 ★**
 
 | 카테고리 | 1위 저장소 | Stars | 전체 순위 |
 | --- | --- | ---: | --- |
-| 편집 가능한 도식과 벡터 도구 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 137,838 | [전체 보기 →](./README.md#editable-diagrams-and-vector-tools) |
-| 에이전트 그림과 워크플로 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,081 | [전체 보기 →](./README.md#agent-figures-and-workflows) |
-| 후학습 방법과 시스템 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 84,915 | [전체 보기 →](./README.md#post-training-methods-and-systems) |
-| 그림 스킬과 생성 도구 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 83,467 | [전체 보기 →](./README.md#figure-skills-and-generators) |
-| 신경망 구조도 | [openai/CLIP](https://github.com/openai/CLIP) | 34,748 | [전체 보기 →](./README.md#neural-network-diagrams) |
-| 결과 그래프와 그림 재현 | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,608 | [전체 보기 →](./README.md#results-plots-and-figure-reproduction) |
+| 편집 가능한 도식과 벡터 도구 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 137,900 | [전체 보기 →](./README.md#editable-diagrams-and-vector-tools) |
+| 에이전트 그림과 워크플로 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,161 | [전체 보기 →](./README.md#agent-figures-and-workflows) |
+| 후학습 방법과 시스템 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 84,989 | [전체 보기 →](./README.md#post-training-methods-and-systems) |
+| 그림 스킬과 생성 도구 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 83,678 | [전체 보기 →](./README.md#figure-skills-and-generators) |
+| 신경망 구조도 | [openai/CLIP](https://github.com/openai/CLIP) | 34,751 | [전체 보기 →](./README.md#neural-network-diagrams) |
+| 결과 그래프와 그림 재현 | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,615 | [전체 보기 →](./README.md#results-plots-and-figure-reproduction) |
 | 그림 생성 연구와 벤치마크 | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,677 | [전체 보기 →](./README.md#figure-generation-research-and-benchmarks) |
 
-업데이트 2026-12-22 (UTC+8)
+업데이트 2026-12-23 (UTC+8)
 
 <!-- stars:end -->
 
