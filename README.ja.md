@@ -11,19 +11,19 @@
 <!-- stars:start -->
 ## 🏆 カテゴリ別ランキング
 
-**収録リポジトリの総合1位** · [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) · **138,035 ★**
+**収録リポジトリの総合1位** · [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) · **138,089 ★**
 
 | カテゴリ | 1位のリポジトリ | Stars | 全順位 |
 | --- | --- | ---: | --- |
-| 編集可能な図とベクターツール | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 138,035 | [すべて見る →](./README.md#editable-diagrams-and-vector-tools) |
-| エージェントの図とワークフロー | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,320 | [すべて見る →](./README.md#agent-figures-and-workflows) |
-| 事後学習の手法とシステム | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 85,145 | [すべて見る →](./README.md#post-training-methods-and-systems) |
-| 作図スキルと生成ツール | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 83,964 | [すべて見る →](./README.md#figure-skills-and-generators) |
-| ニューラルネットワーク構成図 | [openai/CLIP](https://github.com/openai/CLIP) | 34,754 | [すべて見る →](./README.md#neural-network-diagrams) |
-| 実験結果のプロットと図の再現 | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,579 | [すべて見る →](./README.md#results-plots-and-figure-reproduction) |
-| 図の生成研究とベンチマーク | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,676 | [すべて見る →](./README.md#figure-generation-research-and-benchmarks) |
+| 編集可能な図とベクターツール | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 138,089 | [すべて見る →](./README.md#editable-diagrams-and-vector-tools) |
+| エージェントの図とワークフロー | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,394 | [すべて見る →](./README.md#agent-figures-and-workflows) |
+| 事後学習の手法とシステム | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 85,257 | [すべて見る →](./README.md#post-training-methods-and-systems) |
+| 作図スキルと生成ツール | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 84,079 | [すべて見る →](./README.md#figure-skills-and-generators) |
+| ニューラルネットワーク構成図 | [openai/CLIP](https://github.com/openai/CLIP) | 34,758 | [すべて見る →](./README.md#neural-network-diagrams) |
+| 実験結果のプロットと図の再現 | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,584 | [すべて見る →](./README.md#results-plots-and-figure-reproduction) |
+| 図の生成研究とベンチマーク | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,675 | [すべて見る →](./README.md#figure-generation-research-and-benchmarks) |
 
-更新日 2026-12-25 (UTC+8)
+更新日 2026-12-26 (UTC+8)
 
 <!-- stars:end -->
 
