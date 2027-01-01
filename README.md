@@ -14,19 +14,19 @@
 <!-- stars:start -->
 ## 🏆 Category Leaders
 
-**Most stars in this catalog** · [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) · **138,379 ★**
+**Most stars in this catalog** · [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) · **138,410 ★**
 
 | Category | #1 Repository | Stars | Full ranking |
 | --- | --- | ---: | --- |
-| Editable Diagrams and Vector Tools | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 138,379 | [View all →](#editable-diagrams-and-vector-tools) |
-| Agent Figures and Workflows | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,750 | [View all →](#agent-figures-and-workflows) |
-| Post-Training Methods and Systems | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 86,105 | [View all →](#post-training-methods-and-systems) |
-| Figure Skills and Generators | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 84,932 | [View all →](#figure-skills-and-generators) |
-| Neural Network Diagrams | [openai/CLIP](https://github.com/openai/CLIP) | 34,759 | [View all →](#neural-network-diagrams) |
-| Results Plots and Figure Reproduction | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,608 | [View all →](#results-plots-and-figure-reproduction) |
+| Editable Diagrams and Vector Tools | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 138,410 | [View all →](#editable-diagrams-and-vector-tools) |
+| Agent Figures and Workflows | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,805 | [View all →](#agent-figures-and-workflows) |
+| Post-Training Methods and Systems | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 86,305 | [View all →](#post-training-methods-and-systems) |
+| Figure Skills and Generators | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 85,034 | [View all →](#figure-skills-and-generators) |
+| Neural Network Diagrams | [openai/CLIP](https://github.com/openai/CLIP) | 34,760 | [View all →](#neural-network-diagrams) |
+| Results Plots and Figure Reproduction | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,610 | [View all →](#results-plots-and-figure-reproduction) |
 | Figure Generation Research and Benchmarks | [joanrod/star-vector](https://github.com/joanrod/star-vector) | 4,676 | [View all →](#figure-generation-research-and-benchmarks) |
 
-Updated 2026-12-31 (UTC+8)
+Updated 2027-01-01 (UTC+8)
 
 <!-- stars:end -->
 
@@ -62,19 +62,19 @@ Installable skills, paper-to-figure systems, and related indexes.
 
 | Repository | Stars | Use case |
 | --- | ---: | --- |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 84,932 | Draw editorial architecture, process, and system diagrams as self-contained HTML with SVG. [Official gallery](https://cathrynlavery.github.io/diagram-design/) |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 62,271 | Scientific schematics and code-based visualization skills. [Schematics guide](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/docs/skill-guides/scientific-schematics.md) |
-| [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 58,776 | Create and audit publication figures in Python or R, including multi-panel layouts and vector export. [Figure skill guide](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-figure/README.md) |
-| [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37,775 | Create and revise native draw.io diagrams through chat or MCP. [Demos and setup](https://github.com/DayuanJiang/next-ai-draw-io#readme) |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 85,034 | Draw editorial architecture, process, and system diagrams as self-contained HTML with SVG. [Official gallery](https://cathrynlavery.github.io/diagram-design/) |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 62,329 | Scientific schematics and code-based visualization skills. [Schematics guide](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/docs/skill-guides/scientific-schematics.md) |
+| [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 58,816 | Create and audit publication figures in Python or R, including multi-panel layouts and vector export. [Figure skill guide](https://github.com/Yuan1z0825/nature-skills/blob/main/skills/nature-figure/README.md) |
+| [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37,793 | Create and revise native draw.io diagrams through chat or MCP. [Demos and setup](https://github.com/DayuanJiang/next-ai-draw-io#readme) |
 | [yizhiyanhua-ai/fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | 12,279 | Draw technical and agent workflow diagrams from text with SVG and PNG output. [Examples and setup](https://github.com/yizhiyanhua-ai/fireworks-tech-graph#readme) |
-| [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | 11,545 | Turn descriptions or source code into editable draw.io architecture diagrams with validation. [Source examples and exports](https://github.com/Agents365-ai/drawio-skill#readme) |
-| [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 8,206 | Reference-driven scientific illustration. [Paper](https://arxiv.org/abs/2601.23265) · [Official implementation](https://github.com/google-research/papervizagent) |
-| [Haojae/scipilot-figure-skill](https://github.com/Haojae/scipilot-figure-skill) | 3,266 | Scientific figure skill for Claude Code. [Examples and setup](https://github.com/Haojae/scipilot-figure-skill#readme) |
-| [OpenDCAI/Paper2Any](https://github.com/OpenDCAI/Paper2Any) | 2,832 | Generate editable paper diagrams, roadmaps, and slides. [Demos and export formats](https://github.com/OpenDCAI/Paper2Any#readme) |
-| [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) | 2,793 | Draw and revise editable Excalidraw diagrams through an agent with a live canvas. [Setup and examples](https://github.com/yctimlin/mcp_excalidraw#readme) |
+| [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | 11,555 | Turn descriptions or source code into editable draw.io architecture diagrams with validation. [Source examples and exports](https://github.com/Agents365-ai/drawio-skill#readme) |
+| [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 8,208 | Reference-driven scientific illustration. [Paper](https://arxiv.org/abs/2601.23265) · [Official implementation](https://github.com/google-research/papervizagent) |
+| [Haojae/scipilot-figure-skill](https://github.com/Haojae/scipilot-figure-skill) | 3,268 | Scientific figure skill for Claude Code. [Examples and setup](https://github.com/Haojae/scipilot-figure-skill#readme) |
+| [OpenDCAI/Paper2Any](https://github.com/OpenDCAI/Paper2Any) | 2,833 | Generate editable paper diagrams, roadmaps, and slides. [Demos and export formats](https://github.com/OpenDCAI/Paper2Any#readme) |
+| [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) | 2,794 | Draw and revise editable Excalidraw diagrams through an agent with a live canvas. [Setup and examples](https://github.com/yctimlin/mcp_excalidraw#readme) |
 | [llmsresearch/paperbanana](https://github.com/llmsresearch/paperbanana) | 2,559 | Community PaperBanana implementation with CLI, MCP, and Claude Code skills |
 | [ResearAI/AutoFigure](https://github.com/ResearAI/AutoFigure) | 1,980 | Generate illustrations from scientific text |
-| [yejy53/Editable-Design](https://github.com/yejy53/Editable-Design) | 1,254 | Reference-driven editable design workflow |
+| [yejy53/Editable-Design](https://github.com/yejy53/Editable-Design) | 1,255 | Reference-driven editable design workflow |
 | [Trae1ounG/paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) | 1,084 | Recreate paper figures and plots from conference examples |
 
 ## Neural Network Diagrams
@@ -84,22 +84,22 @@ Draw architectures and cross-check model operators, tensor shapes, and connectio
 | Repository | Stars | Use case |
 | --- | ---: | --- |
 
-| [openai/CLIP](https://github.com/openai/CLIP) | 34,759 | Reference for figures of dual encoders and contrastive pretraining. [ICML paper](https://proceedings.mlr.press/v139/radford21a.html) |
-| [lutzroeder/netron](https://github.com/lutzroeder/netron) | 33,832 | Inspect model graphs, node connections, and tensor shapes |
-| [Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention) | 25,493 | Reference for visualizing tiled attention and transfers between GPU memory levels. [FlashAttention paper](https://arxiv.org/abs/2205.14135) |
-| [HarisIqbal88/PlotNeuralNet](https://github.com/HarisIqbal88/PlotNeuralNet) | 25,155 | Draw neural networks with LaTeX and TikZ |
-| [dair-ai/ML-Visuals](https://github.com/dair-ai/ML-Visuals) | 17,477 | Reusable machine learning visuals for papers and talks |
-| [facebookresearch/dinov2](https://github.com/facebookresearch/dinov2) | 13,676 | Reference for self-supervised vision models and feature visualizations |
+| [openai/CLIP](https://github.com/openai/CLIP) | 34,760 | Reference for figures of dual encoders and contrastive pretraining. [ICML paper](https://proceedings.mlr.press/v139/radford21a.html) |
+| [lutzroeder/netron](https://github.com/lutzroeder/netron) | 33,835 | Inspect model graphs, node connections, and tensor shapes |
+| [Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention) | 25,498 | Reference for visualizing tiled attention and transfers between GPU memory levels. [FlashAttention paper](https://arxiv.org/abs/2205.14135) |
+| [HarisIqbal88/PlotNeuralNet](https://github.com/HarisIqbal88/PlotNeuralNet) | 25,153 | Draw neural networks with LaTeX and TikZ |
+| [dair-ai/ML-Visuals](https://github.com/dair-ai/ML-Visuals) | 17,478 | Reusable machine learning visuals for papers and talks |
+| [facebookresearch/dinov2](https://github.com/facebookresearch/dinov2) | 13,679 | Reference for self-supervised vision models and feature visualizations |
 | [jacobgil/pytorch-grad-cam](https://github.com/jacobgil/pytorch-grad-cam) | 13,028 | Produce attribution maps for qualitative comparison panels |
-| [poloclub/transformer-explainer](https://github.com/poloclub/transformer-explainer) | 9,341 | Interactively inspect attention and token flow in a Transformer |
+| [poloclub/transformer-explainer](https://github.com/poloclub/transformer-explainer) | 9,346 | Interactively inspect attention and token flow in a Transformer |
 | [facebookresearch/DiT](https://github.com/facebookresearch/DiT) | 8,661 | Check patch embeddings, adaLN-Zero, and residual branches in DiT. [Paper](https://arxiv.org/abs/2212.09748) |
-| [jessevig/bertviz](https://github.com/jessevig/bertviz) | 8,237 | Visualize Transformer attention at model, head, and neuron scale. [Paper](https://arxiv.org/abs/1906.05714) |
+| [jessevig/bertviz](https://github.com/jessevig/bertviz) | 8,238 | Visualize Transformer attention at model, head, and neuron scale. [Paper](https://arxiv.org/abs/1906.05714) |
 | [alexlenail/NN-SVG](https://github.com/alexlenail/NN-SVG) | 5,703 | Build and export neural network diagrams as SVG in the browser |
 | [bbycroft/llm-viz](https://github.com/bbycroft/llm-viz) | 5,638 | Interactive GPT architecture and tensor visualization |
-| [TransformerLensOrg/TransformerLens](https://github.com/TransformerLensOrg/TransformerLens) | 4,213 | Inspect Transformer activations and attention to ground mechanism figures. [Demos and documentation](https://github.com/TransformerLensOrg/TransformerLens#readme) |
+| [TransformerLensOrg/TransformerLens](https://github.com/TransformerLensOrg/TransformerLens) | 4,217 | Inspect Transformer activations and attention to ground mechanism figures. [Demos and documentation](https://github.com/TransformerLensOrg/TransformerLens#readme) |
 | [szagoruyko/pytorchviz](https://github.com/szagoruyko/pytorchviz) | 3,502 | Visualize PyTorch autograd graphs |
-| [gwding/draw_convnet](https://github.com/gwding/draw_convnet) | 2,872 | Draw convolutional network diagrams from scripts |
-| [mert-kurttutan/torchview](https://github.com/mert-kurttutan/torchview) | 1,096 | Visualize PyTorch forward graphs with tensor shapes |
+| [gwding/draw_convnet](https://github.com/gwding/draw_convnet) | 2,873 | Draw convolutional network diagrams from scripts |
+| [mert-kurttutan/torchview](https://github.com/mert-kurttutan/torchview) | 1,097 | Visualize PyTorch forward graphs with tensor shapes |
 
 ## Agent Figures and Workflows
 
@@ -107,19 +107,19 @@ Find composition references and check tool calls, roles, state, and feedback loo
 
 | Repository | Stars | Use case |
 | --- | ---: | --- |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,750 | Reference for coding agent, tools, and runtime topology. [Paper](https://arxiv.org/abs/2407.16741) |
-| [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 71,898 | Reference for software development roles and agent workflows |
-| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,433 | Reference for agent roles, tasks, and orchestration |
-| [microsoft/autogen](https://github.com/microsoft/autogen) | 62,032 | Reference for collaboration and message routing across agents |
-| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,417 | Reference for RAG indexing, retrieval, and generation |
-| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 47,052 | Reference for stateful agent graphs, branching, and loops |
-| [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | 39,859 | Reference for language model modules and optimization pipelines |
-| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 32,327 | Reference for planning, subagent delegation, and context management diagrams. [Architecture and examples](https://github.com/langchain-ai/deepagents#readme) |
-| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | 31,702 | Reference for handoffs, tool calls, and traces |
-| [huggingface/smolagents](https://github.com/huggingface/smolagents) | 31,063 | Reference for code-action agents, tool calling, and agent loops. [Documentation](https://huggingface.co/docs/smolagents/en/index) |
-| [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 21,055 | Reference for coding agent and tool-environment loops |
-| [camel-ai/camel](https://github.com/camel-ai/camel) | 18,174 | Reference for role-based multi-agent collaboration and messaging |
-| [qwdwqfwq/topconf-paper-figure-gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) | 3,411 | Gallery of conference Figure 1 illustrations and teasers |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,805 | Reference for coding agent, tools, and runtime topology. [Paper](https://arxiv.org/abs/2407.16741) |
+| [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 71,906 | Reference for software development roles and agent workflows |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,454 | Reference for agent roles, tasks, and orchestration |
+| [microsoft/autogen](https://github.com/microsoft/autogen) | 62,031 | Reference for collaboration and message routing across agents |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,423 | Reference for RAG indexing, retrieval, and generation |
+| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 47,075 | Reference for stateful agent graphs, branching, and loops |
+| [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | 39,896 | Reference for language model modules and optimization pipelines |
+| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 32,339 | Reference for planning, subagent delegation, and context management diagrams. [Architecture and examples](https://github.com/langchain-ai/deepagents#readme) |
+| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | 31,726 | Reference for handoffs, tool calls, and traces |
+| [huggingface/smolagents](https://github.com/huggingface/smolagents) | 31,073 | Reference for code-action agents, tool calling, and agent loops. [Documentation](https://huggingface.co/docs/smolagents/en/index) |
+| [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 21,063 | Reference for coding agent and tool-environment loops |
+| [camel-ai/camel](https://github.com/camel-ai/camel) | 18,178 | Reference for role-based multi-agent collaboration and messaging |
+| [qwdwqfwq/topconf-paper-figure-gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) | 3,419 | Gallery of conference Figure 1 illustrations and teasers |
 
 ## Post-Training Methods and Systems
 
@@ -128,20 +128,20 @@ Use these implementations to trace data flow, rollouts, rewards, and policy upda
 | Repository | Stars | Use case |
 | --- | ---: | --- |
 
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 86,105 | Reference for efficient fine-tuning and reinforcement learning |
-| [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 76,757 | Reference for SFT and preference tuning workflows |
-| [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | 43,531 | Reference for distributed training and ZeRO partitioning |
-| [huggingface/open-r1](https://github.com/huggingface/open-r1) | 26,498 | Reproduction recipes for drawing reasoning model distillation, SFT, and GRPO workflows. [Training recipes](https://github.com/huggingface/open-r1#readme) |
-| [verl-project/verl](https://github.com/verl-project/verl) | 24,709 | Reference for rollout and policy update topology. [HybridFlow paper](https://arxiv.org/abs/2409.19256) |
-| [huggingface/peft](https://github.com/huggingface/peft) | 22,090 | Reference for LoRA and other parameter-efficient tuning methods. [Method guides](https://huggingface.co/docs/peft/index) |
-| [huggingface/trl](https://github.com/huggingface/trl) | 20,133 | Reference for SFT, DPO, PPO, and GRPO |
-| [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM) | 18,940 | Reference for data, tensor, and pipeline parallelism |
-| [axolotl-ai-cloud/axolotl](https://github.com/axolotl-ai-cloud/axolotl) | 12,838 | Reference for fine-tuning configs, data recipes, and training stages |
-| [OpenRLHF/OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) | 10,251 | Reference for distributed RLHF and rollout components |
-| [meta-pytorch/torchtune](https://github.com/meta-pytorch/torchtune) | 5,845 | Reference for composing PyTorch post-training stages from recipes. [Training recipe walkthrough](https://meta-pytorch.org/torchtune/stable/deep_dives/recipe_deepdive.html) |
-| [hao-ai-lab/FastVideo](https://github.com/hao-ai-lab/FastVideo) | 4,933 | Reference for video model training and inference |
-| [allenai/open-instruct](https://github.com/allenai/open-instruct) | 3,984 | Reference for instruction tuning and post-training |
-| [NVIDIA-NeMo/RL](https://github.com/NVIDIA-NeMo/RL) | 2,226 | Reference for distributed LLM post-training and RLHF |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 86,305 | Reference for efficient fine-tuning and reinforcement learning |
+| [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 76,765 | Reference for SFT and preference tuning workflows |
+| [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | 43,533 | Reference for distributed training and ZeRO partitioning |
+| [huggingface/open-r1](https://github.com/huggingface/open-r1) | 26,500 | Reproduction recipes for drawing reasoning model distillation, SFT, and GRPO workflows. [Training recipes](https://github.com/huggingface/open-r1#readme) |
+| [verl-project/verl](https://github.com/verl-project/verl) | 24,723 | Reference for rollout and policy update topology. [HybridFlow paper](https://arxiv.org/abs/2409.19256) |
+| [huggingface/peft](https://github.com/huggingface/peft) | 22,092 | Reference for LoRA and other parameter-efficient tuning methods. [Method guides](https://huggingface.co/docs/peft/index) |
+| [huggingface/trl](https://github.com/huggingface/trl) | 20,139 | Reference for SFT, DPO, PPO, and GRPO |
+| [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM) | 18,951 | Reference for data, tensor, and pipeline parallelism |
+| [axolotl-ai-cloud/axolotl](https://github.com/axolotl-ai-cloud/axolotl) | 12,840 | Reference for fine-tuning configs, data recipes, and training stages |
+| [OpenRLHF/OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) | 10,252 | Reference for distributed RLHF and rollout components |
+| [meta-pytorch/torchtune](https://github.com/meta-pytorch/torchtune) | 5,847 | Reference for composing PyTorch post-training stages from recipes. [Training recipe walkthrough](https://meta-pytorch.org/torchtune/stable/deep_dives/recipe_deepdive.html) |
+| [hao-ai-lab/FastVideo](https://github.com/hao-ai-lab/FastVideo) | 4,934 | Reference for video model training and inference |
+| [allenai/open-instruct](https://github.com/allenai/open-instruct) | 3,987 | Reference for instruction tuning and post-training |
+| [NVIDIA-NeMo/RL](https://github.com/NVIDIA-NeMo/RL) | 2,229 | Reference for distributed LLM post-training and RLHF |
 | [PKU-Alignment/safe-rlhf](https://github.com/PKU-Alignment/safe-rlhf) | 1,631 | Reference for diagrams that distinguish reward and safety cost models in RLHF. [Safe RLHF paper](https://arxiv.org/abs/2310.12773) |
 
 ## Editable Diagrams and Vector Tools
@@ -150,22 +150,22 @@ Keep the native source so you can move blocks, rewire arrows, and adjust typogra
 
 | Repository | Stars | Use case |
 | --- | ---: | --- |
-| [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 138,379 | Edit individual objects and save native .excalidraw files |
-| [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) | 91,724 | Define flowcharts, sequence diagrams, and state graphs as text |
-| [tldraw/tldraw](https://github.com/tldraw/tldraw) | 52,002 | Programmable canvas with editable diagram objects |
-| [manimcommunity/manim](https://github.com/manimcommunity/manim) | 45,238 | Create animated explanations and still frames from code |
+| [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 138,410 | Edit individual objects and save native .excalidraw files |
+| [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) | 91,733 | Define flowcharts, sequence diagrams, and state graphs as text |
+| [tldraw/tldraw](https://github.com/tldraw/tldraw) | 52,015 | Programmable canvas with editable diagram objects |
+| [manimcommunity/manim](https://github.com/manimcommunity/manim) | 45,287 | Create animated explanations and still frames from code |
 | [mingrammer/diagrams](https://github.com/mingrammer/diagrams) | 42,875 | Define system components and service topology in Python |
-| [xyflow/xyflow](https://github.com/xyflow/xyflow) | 39,558 | Build interactive node-and-edge system diagrams in React or Svelte. [React Flow examples](https://reactflow.dev/examples) |
-| [d2lang/d2](https://github.com/d2lang/d2) | 26,334 | Define system diagrams as text and export SVG |
+| [xyflow/xyflow](https://github.com/xyflow/xyflow) | 39,567 | Build interactive node-and-edge system diagrams in React or Svelte. [React Flow examples](https://reactflow.dev/examples) |
+| [d2lang/d2](https://github.com/d2lang/d2) | 26,336 | Define system diagrams as text and export SVG |
 | [plantuml/plantuml](https://github.com/plantuml/plantuml) | 13,501 | Write component, activity, and sequence diagrams as text |
 | [antvis/G6](https://github.com/antvis/G6) | 12,450 | Build interactive graphs for multi-agent connections, dependencies, and system topology. [Official examples](https://g6.antv.antgroup.com/en/examples) |
-| [vega/vega](https://github.com/vega/vega) | 12,086 | Define data-driven graphics in JSON and render SVG |
-| [jgraph/drawio](https://github.com/jgraph/drawio) | 10,135 | Edit shapes and connectors in native .drawio files |
-| [gitbrent/PptxGenJS](https://github.com/gitbrent/PptxGenJS) | 6,530 | Generate native PowerPoint shapes and text from code |
-| [jgraph/drawio-mcp](https://github.com/jgraph/drawio-mcp) | 6,061 | Create and edit draw.io diagrams via MCP |
+| [vega/vega](https://github.com/vega/vega) | 12,088 | Define data-driven graphics in JSON and render SVG |
+| [jgraph/drawio](https://github.com/jgraph/drawio) | 10,144 | Edit shapes and connectors in native .drawio files |
+| [gitbrent/PptxGenJS](https://github.com/gitbrent/PptxGenJS) | 6,528 | Generate native PowerPoint shapes and text from code |
+| [jgraph/drawio-mcp](https://github.com/jgraph/drawio-mcp) | 6,066 | Create and edit draw.io diagrams via MCP |
 | [yuzutech/kroki](https://github.com/yuzutech/kroki) | 4,455 | Render text-based diagrams such as Graphviz, D2, and PlantUML from a common API. [Supported formats and examples](https://kroki.io/) |
-| [kieler/elkjs](https://github.com/kieler/elkjs) | 2,973 | Lay out directed and hierarchical graphs in JavaScript, including routed edges. [Layered layout reference](https://eclipse.dev/elk/reference/algorithms/org-eclipse-elk-layered.html) |
-| [cetz-package/cetz](https://github.com/cetz-package/cetz) | 1,911 | Define scientific diagrams in editable Typst source. [Upstream gallery](https://github.com/cetz-package/cetz#examples) |
+| [kieler/elkjs](https://github.com/kieler/elkjs) | 2,975 | Lay out directed and hierarchical graphs in JavaScript, including routed edges. [Layered layout reference](https://eclipse.dev/elk/reference/algorithms/org-eclipse-elk-layered.html) |
+| [cetz-package/cetz](https://github.com/cetz-package/cetz) | 1,910 | Define scientific diagrams in editable Typst source. [Upstream gallery](https://github.com/cetz-package/cetz#examples) |
 | [xflr6/graphviz](https://github.com/xflr6/graphviz) | 1,821 | Write editable DOT graphs in Python and render model, dependency, or workflow diagrams to SVG. [Python examples and formats](https://graphviz.readthedocs.io/en/stable/manual.html) |
 | [pgf-tikz/pgf](https://github.com/pgf-tikz/pgf) | 1,384 | Maintain TikZ source and compile vector figures with LaTeX |
 
@@ -176,16 +176,16 @@ Tools and examples for ablations, learning curves, error bars, and qualitative c
 | Repository | Stars | Use case |
 | --- | ---: | --- |
 
-| [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,608 | Create ablations, learning curves, and multi-panel figures in PDF or SVG |
-| [bokeh/bokeh](https://github.com/bokeh/bokeh) | 20,514 | Build interactive linked plots in Python for exploring time series, embeddings, and experimental results. [Example gallery](https://docs.bokeh.org/en/latest/docs/gallery.html) |
-| [plotly/plotly.py](https://github.com/plotly/plotly.py) | 19,014 | Explore results interactively and export static plots with Kaleido |
-| [mwaskom/seaborn](https://github.com/mwaskom/seaborn) | 14,172 | Plot distributions, group comparisons, and confidence intervals |
-| [rougier/scientific-visualization-book](https://github.com/rougier/scientific-visualization-book) | 11,801 | Scientific visualization book with reproducible examples |
+| [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 23,610 | Create ablations, learning curves, and multi-panel figures in PDF or SVG |
+| [bokeh/bokeh](https://github.com/bokeh/bokeh) | 20,515 | Build interactive linked plots in Python for exploring time series, embeddings, and experimental results. [Example gallery](https://docs.bokeh.org/en/latest/docs/gallery.html) |
+| [plotly/plotly.py](https://github.com/plotly/plotly.py) | 19,013 | Explore results interactively and export static plots with Kaleido |
+| [mwaskom/seaborn](https://github.com/mwaskom/seaborn) | 14,173 | Plot distributions, group comparisons, and confidence intervals |
+| [rougier/scientific-visualization-book](https://github.com/rougier/scientific-visualization-book) | 11,802 | Scientific visualization book with reproducible examples |
 | [vega/altair](https://github.com/vega/altair) | 10,542 | Compose statistical, layered, and faceted figures in Python. [Example gallery](https://altair-viz.github.io/gallery/) |
-| [garrettj403/SciencePlots](https://github.com/garrettj403/SciencePlots) | 9,583 | Matplotlib styles for scientific figures |
-| [tidyverse/ggplot2](https://github.com/tidyverse/ggplot2) | 7,041 | Create publication plots with a grammar of graphics |
-| [PlotJuggler/PlotJuggler](https://github.com/PlotJuggler/PlotJuggler) | 6,429 | Inspect and compare recorded time series for robotics and other experiments. [Demo and documentation](https://github.com/PlotJuggler/PlotJuggler#readme) |
-| [pyvista/pyvista](https://github.com/pyvista/pyvista) | 3,955 | Visualize meshes, volumetric data, and 3D results |
+| [garrettj403/SciencePlots](https://github.com/garrettj403/SciencePlots) | 9,585 | Matplotlib styles for scientific figures |
+| [tidyverse/ggplot2](https://github.com/tidyverse/ggplot2) | 7,040 | Create publication plots with a grammar of graphics |
+| [PlotJuggler/PlotJuggler](https://github.com/PlotJuggler/PlotJuggler) | 6,431 | Inspect and compare recorded time series for robotics and other experiments. [Demo and documentation](https://github.com/PlotJuggler/PlotJuggler#readme) |
+| [pyvista/pyvista](https://github.com/pyvista/pyvista) | 3,958 | Visualize meshes, volumetric data, and 3D results |
 | [holoviz/datashader](https://github.com/holoviz/datashader) | 3,577 | Visualize large point datasets and distributions |
 | [rougier/matplotlib-tutorial](https://github.com/rougier/matplotlib-tutorial) | 3,181 | Matplotlib examples for layout, styling, and plot elements |
 | [holoviz/holoviews](https://github.com/holoviz/holoviews) | 2,929 | Compose and explore linked statistical and scientific views declaratively in Python. [Example gallery](https://holoviews.org/gallery/index.html) |
